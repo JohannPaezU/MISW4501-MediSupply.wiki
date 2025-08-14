@@ -21,42 +21,38 @@ Las tecnologías se eligen considerando:
 
 ### Aplicación Móvil
 
-Lenguaje: Kotlin (
+* Lenguaje: Kotlin
 
 
 ### Backend
 
-Lenguaje/Framework: Python con FastAPI para microservicios ligeros y de alto rendimiento.
+* Lenguaje/Framework: Python con FastAPI para microservicios ligeros y de alto rendimiento.
 
-Arquitectura: microservicios con API Gateway.
+* Arquitectura: microservicios con API Gateway.
 
-Autenticación/Autorización: 
+* Autenticación/Autorización: 
 
-Mensajería interna: RabbitMQ o Apache Kafka para colas y eventos.
-
-Ruteo y mapas: API Google Maps o GraphHopper para optimización en ≤3 s.
-
-Recomendaciones: motor basado en Python (scikit-learn) o TensorFlow Lite.
+* Ruteo y mapas: API Google Maps
 
 ### Base de datos
 
-Principal: PostgreSQL.
+* Principal: PostgreSQL.
 
-Cache: Redis Cluster para datos de alta frecuencia (inventarios, tracking).
+* Cache: Redis Cluster para datos de alta frecuencia (inventarios, tracking).
 
-Procesamiento de datos: Python.
+* Procesamiento de datos: Python.
 
 
 ## Operación y despliegue
-Infraestructura
+### Infraestructura
 
-Cloud: GCP.
+* Cloud: GCP.
 
-Orquestación: Kubernetes (EKS/AKS/GKE) para contenedores Docker.
+* Orquestación: Kubernetes (EKS/AKS/GKE) para contenedores Docker.
 
-CI/CD: GitHub Actions o GitLab CI.
+* CI/CD: GitHub Actions o GitLab CI.
 
-Balanceo: 
+* Balanceo: 
 
 ### Justificación
 * Angular: garantiza rapidez en desarrollo debido a que el equipo de desarrollo ya cuenta con conocimientos en dicho framework, consistencia UI y gran escalabilidad para proyectos de gran tamaño.
