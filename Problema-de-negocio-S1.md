@@ -1,6 +1,6 @@
 # Problema de negocio a resolver
 
-MediSupply necesita unificar e informatizar de extremo a extremo sus procesos de compras, inventarios, ventas y logística —en 4 países— para evitar pérdidas, cumplir SLOs estrictos y sostener el crecimiento. Hoy existen quiebres y fricciones: sobre/infraabastecimiento por falta de integración compras–inventario–demanda, duplicidad de compras entre países, reprogramación de pedidos por promesas sin inventario, e ineficiencias en cadena de frío y ruteo. La nueva solución debe proveer inventario en tiempo real, optimización de compras, generación de rutas en segundos, trazabilidad completa y seguridad/auditoría, para habilitar objetivos de crecimiento (≥10% anual), reducción de vencimientos (−60%) y de pedidos rechazados (−30%). 
+MediSupply necesita unificar e informatizar de extremo a extremo sus procesos de compras, inventarios, ventas y logística en 4 países para evitar pérdidas, cumplir SLOs estrictos y sostener el crecimiento. Hoy existen quiebres y fricciones: sobreabastecimiento y desabastecimiento por falta de integración entre compras,inventario y demanda; duplicidad de compras entre países, reprogramación de pedidos por promesas sin inventario, e ineficiencias en cadena de frío y ruteo. La nueva solución debe proveer inventario en tiempo real, optimización de compras, generación de rutas en segundos, trazabilidad completa y seguridad/auditoría, para habilitar objetivos de crecimiento (≥10% anual), reducción de vencimientos (−60%) y de pedidos rechazados (−30%). 
 
 Datos clave del problema actual:
 
