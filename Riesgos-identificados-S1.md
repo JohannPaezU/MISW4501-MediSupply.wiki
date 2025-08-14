@@ -1,4 +1,4 @@
-# Riesgos identificados (con foco arquitectural)
+# Riesgos identificados
 
 * Disponibilidad/latencia: no alcanzar 99.95% ni SLOs (1–2 s en consultas; 500 ms refresco tracking; 100–400 pedidos/min). Impacto directo en servicio y KPIs. 
 
