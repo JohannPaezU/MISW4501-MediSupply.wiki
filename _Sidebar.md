@@ -1,6 +1,6 @@
 ### Proyecto del curso
 
-#### Semana 1
+#### Semana 2
 * Documento de alcance:
     * [EDT en formato árbol](EDT-en-formato-árbol)
     * [EDT en formato tabular](EDT-en-formato-tabular)
