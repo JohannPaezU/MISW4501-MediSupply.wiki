@@ -30,4 +30,4 @@ ERP / Inventarios locales | Sincronizar stock | Bidireccional | Integración par
 
 ## Diagrama
 
-<img width="2362" height="1001" alt="centexto" src="https://github.com/user-attachments/assets/865da9ec-a391-4189-a297-ee567e63e056" />
+<img width="2362" height="1661" alt="contexto" src="https://github.com/user-attachments/assets/7397b517-5ec2-4002-9c52-96947ad5fd79" />
