@@ -1,5 +1,4 @@
 # Modelo de dominio
-![](https://github.com/user-attachments/assets/d8c60701-ad8d-433f-90f4-1e1810390771)
+![](https://github.com/user-attachments/assets/bf3a6a6f-3ac0-49dd-8ef6-64115d6a1966)
 
-
-Enlace en HD: https://github.com/user-attachments/assets/d8c60701-ad8d-433f-90f4-1e1810390771
+Enlace en HD: https://github.com/user-attachments/assets/bf3a6a6f-3ac0-49dd-8ef6-64115d6a1966
