@@ -29,4 +29,4 @@ Sensores IoT (temperatura, GPS) | Enviar telemetría | Unidireccional → MediSu
 ERP / Inventarios locales | Sincronizar stock | Bidireccional | Integración para importar datos iniciales o mantener sincronización de inventarios.
 
 
-<img width="2362" height="1201" alt="centexto" src="https://github.com/user-attachments/assets/865da9ec-a391-4189-a297-ee567e63e056" />
+<img width="2362" height="1001" alt="centexto" src="https://github.com/user-attachments/assets/865da9ec-a391-4189-a297-ee567e63e056" />
