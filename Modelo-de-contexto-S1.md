@@ -28,5 +28,6 @@ Bancos / Pasarelas de pago | Procesar pagos | Bidireccional | MediSupply envía 
 Sensores IoT (temperatura, GPS) | Enviar telemetría | Unidireccional → MediSupply | Sensores reportan ubicación, temperatura y alertas de cadena de frío.
 ERP / Inventarios locales | Sincronizar stock | Bidireccional | Integración para importar datos iniciales o mantener sincronización de inventarios.
 
+## Diagrama
 
 <img width="2362" height="1001" alt="centexto" src="https://github.com/user-attachments/assets/865da9ec-a391-4189-a297-ee567e63e056" />
