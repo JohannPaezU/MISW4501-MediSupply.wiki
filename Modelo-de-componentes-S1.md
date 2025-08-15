@@ -1,3 +1,5 @@
+# Modelo de Componentes
+
 ## Web App Angular
 
 * Responsabilidades: UI de backoffice y portal cliente: pedidos, inventario, rutas/ETA, devoluciones, visitas comerciales, reportes básicos.
