@@ -81,11 +81,6 @@ MS:
 
 * Alta disponibilidad: gestionada por GCP.
 
-### Nodo: Redis
-
-* Tipo: Memorystore (Redis Cluster).
-
-* Alta disponibilidad: cluster replicado multi-zona.
 
 ### Nodo: Base de datos
 
@@ -113,6 +108,7 @@ MS:
 
 
 ## Diagrama:
-![](https://github.com/user-attachments/assets/07875732-e136-4fc5-95c6-225e5e6fde1d)
+![](https://github.com/user-attachments/assets/e4ba750f-c28f-4f73-abc8-d391c98e1dd1)
 
-Enlace en HD: https://github.com/user-attachments/assets/07875732-e136-4fc5-95c6-225e5e6fde1d
+Enlace en HD: https://github.com/user-attachments/assets/e4ba750f-c28f-4f73-abc8-d391c98e1dd1
+
