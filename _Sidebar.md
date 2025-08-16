@@ -13,7 +13,7 @@
     * [Backlog de arquitectura](Backlog-de-arquitectura-S1)
 
 * Estrategia de pruebas:
-    * [Aplicación Bajo Pruebas](Componentes-a-probar-S1)
+    * [Aplicación Bajo Pruebas](Aplicación_Bajo_Pruebas)
     * [Alcance de las pruebas](Alcance-de-las-pruebas-S1)
     * [Tipos de pruebas](Tipos-de-pruebas-S1)
 
