@@ -30,15 +30,12 @@ Las tecnologías se eligen considerando:
 
 * Arquitectura: microservicios con API Gateway.
 
-* Autenticación/Autorización: 
-
+* Autenticación/Autorización: pyJWT
 * Ruteo y mapas: API Google Maps
 
 ### Base de datos
 
 * Principal: PostgreSQL.
-
-* Cache: Redis Cluster para datos de alta frecuencia (inventarios, tracking).
 
 * Procesamiento de datos: Python.
 
@@ -48,18 +45,18 @@ Las tecnologías se eligen considerando:
 
 * Cloud: GCP.
 
-* Orquestación: Kubernetes (EKS/AKS/GKE) para contenedores Docker.
+* Orquestación: Kubernetes para contenedores Docker.
 
-* CI/CD: GitHub Actions o GitLab CI.
+* CI/CD: GitHub Actions
 
-* Balanceo: 
+* Balanceo: Google Cloud Load Balancing
 
 ### Justificación
 * Angular: garantiza rapidez en desarrollo debido a que el equipo de desarrollo ya cuenta con conocimientos en dicho framework, consistencia UI y gran escalabilidad para proyectos de gran tamaño.
 
 * FastAPI + microservicios: desacople, escalado independiente y facilidad de mantenimiento.
 
-* PostgreSQL + Redis: gran consistencia, velocidad y capacidad de manejo de grandes volúmenes.
+* PostgreSQL: gran consistencia, velocidad y capacidad de manejo de grandes volúmenes.
 
 * Kubernetes: despliegue repetible, escalado automático y alta disponibilidad.
 
