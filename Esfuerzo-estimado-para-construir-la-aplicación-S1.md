@@ -5,9 +5,11 @@
 
 * Productividad real: 15 h/semana/persona.
 
+* Integrantes: 4 desarrolladores
+
 * Total disponible: 960 HH.
 
-* Metodología: iterativo–incremental (sprints de 2 semanas).
+* Metodología: iterativo (sprints semanales).
 
 * Foco en MVP esencial:
 
