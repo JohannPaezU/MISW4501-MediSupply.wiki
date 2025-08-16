@@ -25,7 +25,7 @@
 
 
 ## Estimación de esfuerzo por fase
-Fase 1 – Arquitectura y Prototipado 8 semanas
+## Fase 1 – Arquitectura y Prototipado 8 semanas
 
 Actividades:
 
