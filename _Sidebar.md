@@ -14,8 +14,7 @@
 
 * Estrategia de pruebas:
     * [Aplicación Bajo Pruebas](Aplicación-Bajo-Pruebas-S1)
-    * [Alcance de las pruebas](Alcance-de-las-pruebas-S1)
-    * [Tipos de pruebas](Tipos-de-pruebas-S1)
+    * [Contexto de la estrategia de pruebas](Contexto-de-la-estrategia-de-pruebas-S1)
 
 * Visión de arquitectura:
     * [Problema de negocio](Problema-de-negocio-S1)
