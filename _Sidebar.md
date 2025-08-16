@@ -22,6 +22,7 @@
     * [Objetivos de los stakeholders](Objetivos-de-los-stakeholders-S1)
     * [Riesgos identificados](Riesgos-identificados-S1)
     * [Restricciones de negocio y tecnología](Restricciones-de-negocio-y-tecnología-S1)
+    * [Esfuerzo estimado para construir la aplicación](Esfuerzo-estimado-para-construir-la-aplicación-S1)
     * [Modelo de contexto](Modelo-de-contexto-S1)
     * [Modelo de dominio](Modelo-de-dominio-S1)
     * [Modelo de componentes](Modelo-de-componentes-S1)
