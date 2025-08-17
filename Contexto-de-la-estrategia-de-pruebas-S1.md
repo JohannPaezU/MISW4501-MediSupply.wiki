@@ -119,18 +119,19 @@ No se contempla la contratación de personal externo. El equipo interno asumirá
 - E2E: Cypress / Playwright / Espresso
 - Aceptación: checklist manual + validación HU
 
-| Nivel         | Tipo de Prueba | Técnica                                | Componente                  | Objetivo   |
-|--------------|----------------|----------------------------------------|-----------------------------|------------|
-| Unidad       | Funcional      | Automatizada (Pytest, JUnit)           | Backend, Android            | 2.1.1      |
-| Unidad       | Caja blanca    | Automatizada                           | Backend                     | 2.1.1      |
-| Integración  | Funcional      | Automatizada (HTTPX, TestClient)       | API Gateway, microservicios | 2.1.2      |
-| Integración  | Caja negra     | Automatizada                           | Backend/API                 | 2.1.2      |
-| Sistema Web  | Funcional      | Automatizada (Cypress, Playwright)     | Web (Angular)               | 2.1.3      |
-| Sistema Mob. | Funcional      | Automatizada (Espresso)                | Android (Kotlin)            | 2.1.3      |
-| Sistema Full | Caja negra     | Automatizada                           | Web + Android               | 2.1.3      |
-| Aceptación   | Funcional      | Manual (Checklist + Validación HU)     | Web + Android               | 2.1.3      |
-| Aceptación   | Caja negra     | Manual                                 | Web + Android               | 2.1.3      |
-
+| Nivel              | Tipo de Prueba           | Técnica                                      | Componente                       | Objetivo   |
+|-------------------|--------------------------|----------------------------------------------|----------------------------------|------------|
+| Unidad            | Funcional                | Automatizada (Pytest, JUnit)                 | Backend (FastAPI), Android       | 2.1.1      |
+| Unidad            | Caja blanca              | Automatizada                                 | Backend                          | 2.1.1      |
+| Integración       | Funcional                | Automatizada (HTTPX, TestClient, Supertest)  | API Gateway, microservicios      | 2.1.2      |
+| Integración       | Caja negra               | Automatizada                                 | Backend/API                      | 2.1.2      |
+| Sistema (Web)     | Funcional                | Automatizada (Cypress, Playwright)           | Aplicación Web (Angular)         | 2.1.3      |
+| Sistema (Android) | Funcional                | Automatizada (Espresso)                      | Aplicación Móvil (Kotlin)        | 2.1.3      |
+| Sistema (Web/Mob) | Caja negra               | Automatizada                                 | Web + Android                    | 2.1.3      |
+| Sistema           | Seguridad                | Manual y automatizada (headers, auth, roles) | Web + Backend                    | 2.1.3      |
+| Sistema           | Internacionalización     | Manual (Herramienta de traducción Chrome)    | Aplicación Web y Móvil           | 2.1.3      |
+| Aceptación        | Funcional                | Manual (Checklist + Validación HU)           | Web + Android                    | 2.1.3      |
+| Aceptación        | Caja negra               | Manual                                       | Web + Android                    | 2.1.3      |
 ---
 
 ### 2.5. Distribución de Esfuerzo
@@ -163,7 +164,7 @@ Dedicación semanal total: 4 horas (1h por integrante)
 **Actividades por semana:**
 - Semana 9–10: Pruebas unitarias (autenticación, inventario, pedidos)
 - Semana 11–12: Flujos E2E web, pruebas funcionales móviles
-- Semana 13–14: Pruebas integración logística-bodega, validación HU
-- Semana 15–16: Flujo E2E completo, análisis de cobertura, cierre
+- Semana 13–14: Pruebas integración logística-bodega, validación HU, Pruebas de Internacionalización
+- Semana 15–16: Flujo E2E completo, análisis de cobertura, Pruebas de Seguridad, cierre
 
 > Las pruebas se alinearán con las funcionalidades listas por sprint.
