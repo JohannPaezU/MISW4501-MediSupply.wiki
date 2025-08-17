@@ -66,7 +66,7 @@
 * Provee: API REST /api/logistica
 
 
-## IoT Telemetry MS <<microservice>>
+## IoT Telemetry MS
 
 * Responsabilidades: ingestión y normalización de SensorIoT (GPS/temperatura), alertas cadena de frío.
 
@@ -74,7 +74,7 @@
 
 
 
-##  Notificaciones MS <<microservice>>
+##  Notificaciones MS 
 
 Responsabilidades: email/SMS/push para eventos (pedido creado, alerta cadena frío, entrega confirmada).
 
