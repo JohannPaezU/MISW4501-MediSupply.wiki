@@ -6,11 +6,10 @@
 
 * Interfaces (consume): REST (API Gateway)
 
-* Datos: estado UI local (cache HTTP, IndexedDB opcional).
+* Datos: estado UI local 
 
 * SLO: TTI < 3s en 4G; vistas críticas < 1s tras datos.
 
-* Seguridad: OAuth2/OIDC PKCE, refresh tokens rotados.
 
 
 ## Mobile App Kotlin
