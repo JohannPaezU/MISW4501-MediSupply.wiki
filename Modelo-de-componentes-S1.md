@@ -8,8 +8,6 @@
 
 * Datos: estado UI local (cache HTTP, IndexedDB opcional).
 
-* Redis: N/A (lado server).
-
 * SLO: TTI < 3s en 4G; vistas críticas < 1s tras datos.
 
 * Seguridad: OAuth2/OIDC PKCE, refresh tokens rotados.
