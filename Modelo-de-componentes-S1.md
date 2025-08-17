@@ -95,7 +95,7 @@ Provee: API REST /api/notificaciones + consumidores Pub/Sub.
 * Escalado: por picos de cobro.
 
 
-## Cloud SQL (PostgreSQL) <<database>>
+## Cloud SQL (PostgreSQL) 
 
 * Responsabilidades: almacenamiento transaccional; schemas por servicio.
 
