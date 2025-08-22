@@ -1,6 +1,37 @@
 ### Proyecto del curso
 
-#### Semana 2
+#### 🚀 Semana 3
+* Escenarios de calidad:
+    * [ASR para el requisito: Latencia](ASR-para-el-requisito-Latencia)
+    * [ASR para el requisito: Seguridad](ASR-para-el-requisito-Seguridad)
+
+* Documentación de historias:
+    * [Historias de usuario](Historias-de-usuario-S3)
+
+* Estrategia de pruebas:
+    * [Componentes a probar](Componentes-a-probar-S3)
+    * [Alcance de las pruebas](Alcance-de-las-pruebas-S3)
+    * [Tipos de pruebas](Tipos-de-pruebas-S3)
+
+* Definición de frameworks y ambientes:
+    * [Framework para pruebas](Framework-para-pruebas-S3)
+    * [Framework para el componente web](Framework-para-componente-web-S3)
+    * [Framework para el componente móvil](Framework-para-componente-móvil-S3)
+    * [Ambientes cloud, CI/CD y herramientas](Ambientes-y-herramientas-S3)
+
+* Boards del proyecto:
+    * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1)
+        * [Gestión de actividades de la semana](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2067&sprintStarted=true&sprints=67)
+    * [Backlog general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+        * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
+        * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
+        * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
+
+***
+
+<details>
+<summary> 🚀 Semana 2</summary>
+
 * Documento de alcance:
     * [EDT en formato árbol](EDT-en-formato-árbol)
     * [EDT en formato tabular](EDT-en-formato-tabular)
@@ -31,7 +62,6 @@
 * Board del proyecto:
     * [Tablero en Jira](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1)
 
-* Showcase:
-    * Video con evidencias
+</details>
 
 ***
