@@ -1,10 +1,10 @@
 | Código | Nombre | Descripción | Responsable | Puntos |
 |--------|--------|-------------|-------------|--------|
 | [HU01](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-75) | Generación de rutas de entrega                    |Como planificador logístico, quiero poder generar rutas de entrega óptimas en menos de 3 segundos y visualizar en tiempo real la ubicación de los camiones, para garantizar entregas en los tiempos comprometidos y reducir costos logísticos.| Juan Sebastián C      |   5     |
-| HU02 |        |             |             |        |
-| HU03 |        |             |             |        |
-| HU04 |        |             |             |        |
-| HU05 |        |             |             |        |
+| [HU02](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-71) | Registro de proveedores y carga de productos (individual y masivo)                   |Como administrador, quiero poder registrar proveedores y cargar productos de forma individual o masiva (CSV/Excel), con fichas técnicas, certificados sanitarios y condiciones de almacenamiento, para garantizar que el catálogo esté actualizado y cumpla normativas regulatorias| Juan Sebastián C      |   5     |
+| [HU03](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-72) | Registro de vendedores y creación de planes de venta                    |Como gerente comercial, quiero poder registrar vendedores y asignarles planes de venta por producto, región y periodo, para monitorear el cumplimiento de metas y optimizar la estrategia comercial| Juan Sebastián C      |   5     |
+| [HU04](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-73) | Consulta de reportes e informes de los vendedores                   |Como director comercial, quiero poder consultar reportes e informes por vendedor y zona geográfica, para evaluar desempeño, comparar resultados y tomar decisiones basadas en datos| Juan Sebastián C      |   5     |
+| [HU05](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-74) | Consulta y localización de productos en bodegas                    |Como operador logístico, quiero poder consultar y localizar productos en bodegas en menos de 1 segundo, con detalle de lote, fecha de vencimiento, condiciones y ubicación física, para agilizar la preparación de pedidos y reducir errores| Juan Sebastián C      |   5     |
 | HU06 |        |             |             |        |
 | HU07 |        |             |             |        |
 | HU08 |        |             |             |        |
