@@ -9,9 +9,8 @@
     * [Historias de usuario](Historias-de-usuario-S3)
 
 * Estrategia de pruebas:
-    * [Componentes a probar](Componentes-a-probar-S3)
-    * [Alcance de las pruebas](Alcance-de-las-pruebas-S3)
-    * [Tipos de pruebas](Tipos-de-pruebas-S3)
+    * [Aplicación Bajo Pruebas](Aplicación-Bajo-Pruebas-S3)
+    * [Contexto de la estrategia de pruebas](Contexto-de-la-estrategia-de-pruebas-S3)
 
 * Definición de frameworks y ambientes:
     * [Framework para pruebas](Framework-para-pruebas-S3)
