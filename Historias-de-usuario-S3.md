@@ -1,6 +1,6 @@
 | Código | Nombre | Descripción | Responsable | Puntos |
 |--------|--------|-------------|-------------|--------|
-| HU01 |        |             |             |        |
+| [HU01](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-75) | Generación de rutas de entrega                    |Como planificador logístico, quiero poder generar rutas de entrega óptimas en menos de 3 segundos y visualizar en tiempo real la ubicación de los camiones, para garantizar entregas en los tiempos comprometidos y reducir costos logísticos.| Juan Sebastián C      |   5     |
 | HU02 |        |             |             |        |
 | HU03 |        |             |             |        |
 | HU04 |        |             |             |        |
