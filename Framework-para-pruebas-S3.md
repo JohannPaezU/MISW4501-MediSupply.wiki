@@ -1,13 +1,23 @@
 ## Frameworks para pruebas
 
-- **Backend (FastAPI, Python):**  
-  Se utilizará **Pytest** con soporte de `pytest-asyncio` y `httpx.TestClient` para pruebas unitarias e integración. Pytest ofrece un ecosistema maduro, fixtures reutilizables, ejecución rápida y compatibilidad con el enfoque asíncrono de FastAPI.
+### Backend (FastAPI, Python)
+- **Framework seleccionado:** Pytest + `pytest-asyncio` + `httpx.TestClient`
+- **Razón para la elección:** Pytest es el estándar en proyectos Python modernos, soporta pruebas asíncronas (clave para FastAPI), permite crear fixtures reutilizables y se integra fácilmente con librerías de cobertura y mocks. Esto asegura pruebas unitarias e integración robustas en servicios backend.
 
-- **Frontend Web (Angular 17):**  
-  Se empleará **Jest** junto con **Angular Testing Library**. Esto permite realizar pruebas unitarias de componentes y servicios con un enfoque en accesibilidad y usabilidad, reduciendo la dependencia de navegadores reales.
+---
 
-- **Pruebas End-to-End (Web):**  
-  Se opta por **Playwright**, que permite pruebas robustas de extremo a extremo en múltiples navegadores, con generación automática de trazas y capturas en caso de fallo, ideal para pipelines de CI/CD.
+### Frontend Web (Angular 17)
+- **Framework seleccionado:** Jest + Angular Testing Library
+- **Razón para la elección:** Jest ofrece ejecución rápida y confiable de pruebas unitarias sin necesidad de navegador real. Junto con Angular Testing Library, permite validar componentes desde la perspectiva del usuario, promoviendo buenas prácticas de accesibilidad y usabilidad.
 
-- **Aplicación Móvil (Android, Kotlin):**  
-  Se usará **Espresso**, framework oficial para pruebas de UI en Android. Permite validar flujos básicos en la aplicación móvil y asegura consistencia en la interacción de usuario.
+---
+
+### Pruebas End-to-End (Web)
+- **Framework seleccionado:** Playwright
+- **Razón para la elección:** Playwright soporta múltiples navegadores, pruebas en paralelo y generación de trazas/capturas automáticas. Esto facilita la detección de errores en CI/CD y brinda confiabilidad para validar flujos críticos de negocio de extremo a extremo.
+
+---
+
+### Aplicación Móvil (Android, Kotlin)
+- **Framework seleccionado:** Espresso
+- **Razón para la elección:** Espresso es el framework oficial de Google para pruebas de UI en Android. Su integración nativa con Android Studio y emuladores/dispositivos reales lo convierte en la opción más confiable para validar interacciones en la aplicación móvil.
