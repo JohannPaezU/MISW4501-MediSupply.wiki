@@ -4,7 +4,7 @@
   <tr>
     <td colspan="2" width="50%">
         <b>ID:</b>
-        <a href="https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-42?atlOrigin=eyJpIjoiOWM5MTdkM2U5YjQwNDg4MThjNWExMzkzNWMzMzAyMTgiLCJwIjoiaiJ9">EC001</a>
+        <a href="https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-42">EC001</a>
     </td>
     <td width="25%"><b>Latencia</b></td>
     <td width="25%"><b>Versión</b> 1.0</td>
@@ -38,7 +38,7 @@
   <tr>
     <td colspan="2" width="50%">
         <b>ID:</b>
-        <a href="https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-43?atlOrigin=eyJpIjoiYTc4NWNmOGM5OTdhNDNlZmExZDkxMDA5YzIwYTJmNzUiLCJwIjoiaiJ9">EC002</a>
+        <a href="https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-43">EC002</a>
     </td>
     <td width="25%"><b>Latencia</b></td>
     <td width="25%"><b>Versión</b> 1.0</td>
