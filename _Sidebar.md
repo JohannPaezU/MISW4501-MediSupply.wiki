@@ -1,6 +1,19 @@
 ### Proyecto del curso
 
-#### 🚀 Semana 3
+
+#### 🚀 Semana 4
+* Escenarios de calidad:
+    * ~~[ASR para el requisito: Latencia [Deprecado]](ASR-para-el-requisito-Latencia)~~
+    * [ASR para el requisito: Seguridad](ASR-para-el-requisito-Seguridad)
+    * [ASR para el requisito: Disponibilidad](ASR-para-el-requisito-Disponibilidad)
+
+
+
+***
+
+<details>
+<summary> 🚀 Semana 3</summary>
+
 * Escenarios de calidad:
     * [ASR para el requisito: Latencia](ASR-para-el-requisito-Latencia)
     * [ASR para el requisito: Seguridad](ASR-para-el-requisito-Seguridad)
@@ -25,6 +38,8 @@
         * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
         * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
         * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
+
+</details>
 
 ***
 
