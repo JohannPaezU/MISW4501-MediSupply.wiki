@@ -6,6 +6,7 @@
     * ~~[ASR para el requisito: Latencia [Deprecado]](ASR-para-el-requisito-Latencia)~~
     * [ASR para el requisito: Seguridad](ASR-para-el-requisito-Seguridad)
     * [ASR para el requisito: Disponibilidad](ASR-para-el-requisito-Disponibilidad)
+    * [Justificación cambio de ASRs de Latencia por Disponibilidad](Justificacion-cambio-ASR)
 
 
 
