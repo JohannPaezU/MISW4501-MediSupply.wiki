@@ -1,20 +1,39 @@
 ### Proyecto del curso
 
-
 #### 🚀 Semana 4
 * Escenarios de calidad:
-    * ~~[ASR para el requisito: Latencia [Deprecado]](ASR-para-el-requisito-Latencia)~~
-    * [ASR para el requisito: Seguridad](ASR-para-el-requisito-Seguridad)
-    * [ASR para el requisito: Disponibilidad](ASR-para-el-requisito-Disponibilidad)
+    * [ASR para el requisito: Disponibilidad](ASR-para-el-requisito-Disponibilidad-S4)
+    * [ASR para el requisito: Seguridad](ASR-para-el-requisito-Seguridad-S4)
     * [Justificación cambio de ASRs de Latencia por Disponibilidad](Justificacion-cambio-ASR)
 
+* Diseño detallado de arquitectura:
+    * [Vista funcional: modelo de componentes](Modelo-de-componentes-S4)
+        * [Razonamiento y patrones para diseñar el modelo de componentes](Razonamiento-y-patrones-modelo-de-componentes-S4)
+    * [Vista despliegue: modelo de despliegue](Modelo-de-despliegue-S4)
+        * [Razonamiento y patrones para diseñar el modelo de despliegue](Razonamiento-y-patrones-modelo-de-despliegue-S4)
+    * [Vista de información: modelo de datos](Modelo-de-datos-S4)
+        * [Razonamiento y patrones para diseñar el modelo de datos](Razonamiento-y-patrones-modelo-de-datos-S4)
 
+* Diseño de experimentos de arquitectura:
+    * [Diseño del experimento para el requisito de Disponibilidad](Diseno-experimento-para-el-requisito-Disponibilidad-S4)
+    * [Diseño del experimento para el requisito de Seguridad](Diseno-experimento-para-el-requisito-Seguridad-S4)
+
+* Estrategia de pruebas refinada:
+    * [Aplicación bajo pruebas](Aplicación-Bajo-Pruebas-S4)
+    * [Contexto de la estrategia de pruebas](Contexto-de-la-estrategia-de-pruebas-S4)
+
+* Boards del proyecto:
+    * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1)
+        * Gestión de actividades de la semana 4
+    * [Backlog general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+        * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
+        * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
+        * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
 
 ***
 
 <details>
 <summary> 🚀 Semana 3</summary>
-
 * Escenarios de calidad:
     * [ASR para el requisito: Latencia](ASR-para-el-requisito-Latencia)
     * [ASR para el requisito: Seguridad](ASR-para-el-requisito-Seguridad)
