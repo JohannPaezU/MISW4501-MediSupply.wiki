@@ -34,6 +34,7 @@
 
 <details>
 <summary> 🚀 Semana 3</summary>
+
 * Escenarios de calidad:
     * [ASR para el requisito: Latencia](ASR-para-el-requisito-Latencia)
     * [ASR para el requisito: Seguridad](ASR-para-el-requisito-Seguridad)
