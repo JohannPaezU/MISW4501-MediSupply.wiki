@@ -1,10 +1,13 @@
-
 # Estrategia de Pruebas - MediSupply
 
 ## 1. Aplicación Bajo Pruebas
 
-### 1.1. Nombre Aplicación: MediSupply  
-### 1.2. Versión: 1.0.0  
+### 1.1. Nombre de la Aplicación  
+**MediSupply**
+
+### 1.2. Versión  
+**1.0.0**
+
 ### 1.3. Descripción
 
 MediSupply es una solución tecnológica compuesta por una aplicación web y una aplicación móvil, diseñada para optimizar la gestión de la cadena de suministro de insumos médicos en la empresa MediSupply. Esta plataforma busca integrar los procesos de compras, inventarios, logística y ventas en un sistema centralizado, con el fin de reducir pérdidas, mejorar la trazabilidad y garantizar la disponibilidad oportuna de productos médicos.
@@ -18,52 +21,41 @@ MediSupply es una solución tecnológica compuesta por una aplicación web y una
 
 La aplicación está diseñada para soportar escenarios críticos en el sector salud, cumpliendo atributos de calidad como seguridad, disponibilidad, escalabilidad, integridad de datos, latencia reducida y tolerancia a fallos.
 
+---
+
 ### 1.4. Funcionalidades Core
 
 #### Aplicación Web
 
 **[Épica 1 WEB] Gestión integral de proveedores, productos e inventarios**
-
-- Registro y carga masiva de proveedores.
-- Registro y carga masiva de productos médicos.
-- Consulta y localización de productos en bodegas (por ubicación, lote, temperatura, etc.).
+- [HU02: Registro de proveedores y carga de productos (individual y masivo)](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-71)
+- [HU05: Consulta y localización de productos en bodegas](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-74)
 
 **[Épica 2 WEB] Planificación, control y optimización de ventas y distribución**
-
-- Registro de vendedores y asignación de planes de venta por zona/producto.
-- Generación de rutas de entrega (incluyendo asignación de pedidos a camiones).
-- Visualización de camiones y rutas en tiempo real (con actualización < 500 ms).
-- Registro y visualización de entregas, devoluciones y rechazos con evidencia visual.
+- [HU03: Registro de vendedores y creación de planes de venta](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-72)
+- [HU01: Generación de rutas de entrega](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-75)
+- [HU04: Consulta de reportes e informes de los vendedores](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-73)
 
 **Funcionalidades generales**
+- [HU011: Registro de cliente](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-45)
 
-- Registro de usuarios (proveedores, vendedores, administradores).
-- Inicio de sesión seguro con control de acceso por roles.
+---
 
 #### Aplicación Móvil
 
 **[Épica 1 MÓVIL] Gestión de la Fuerza de Ventas**
-
-- Inicio de sesión de vendedores con rol específico.
-- Consulta de rutas de visitas programadas por fecha.
-- Registro de visitas a clientes con geolocalización.
-- Creación de pedidos en línea con consulta de inventario en tiempo real.
-- Captura de evidencia visual (fotos/videos) durante la visita.
-- Recomendación de productos basada en perfil del cliente, zona y temporada.
-- Visualización del historial del cliente: productos frecuentes, devoluciones, condiciones pactadas.
+- [HU07: Consulta de ruta de visita por fecha](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-52)
+- [HU08: Registro de la visita de un cliente](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-53)
+- [HU09: Creación de un pedido en línea con consulta de inventario en tiempo real](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-54)
+- [HU10: Procesamiento de video y generación de recomendación](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-55)
+- [HU06: Consulta de clientes por parte de los vendedores](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-51)
 
 **[Épica 2 MÓVIL] Autogestión y seguimiento de pedidos para clientes institucionales**
+- [HU012: Creación de pedido](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-46)
+- [HU013: Consulta de los estados de los pedidos](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-47)
+- [HU014: Consulta de las entregas programadas](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-48)
 
-- Registro de clientes institucionales desde la app.
-- Creación directa de pedidos por parte del cliente.
-- Consulta del estado del pedido en tiempo real (recibido, en preparación, en tránsito, entregado).
-- Visualización de entregas programadas y camión asignado en mapa.
-- Registro de devoluciones o no conformidades con evidencia y comentarios.
-
-**Funcionalidades generales**
-
-- Inicio de sesión del cliente institucional.
-- Interfaz multilenguaje (ES/EN) e intuitiva.
+---
 
 ### 1.5. Diagrama de Arquitectura  
 [Modelo de Componentes S1](https://github.com/JohannPaezU/MISW4501-MediSupply/wiki/Modelo-de-componentes-S1)
