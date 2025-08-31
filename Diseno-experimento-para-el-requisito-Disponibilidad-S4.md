@@ -6,7 +6,7 @@
 | **Resultados esperados** | Se espera que el servicio de consulta de pedidos mantenga una disponibilidad continua, la cual será verificada mediante un componente de monitoreo. Esto permitirá validar que la arquitectura implementada incorpora las medidas necesarias para garantizar el acceso confiable y permanente a la información de los pedidos. |
 | **Recursos requeridos** | Python, FastAPI, Celery, Redis, SQLAlchemy, Pydantic, Uvicorn, Git, GitHub. |
 | **Elementos de arquitectura involucrados** | • ASR involucrado:<br>https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-88<br>• Modelo de componentes:<br>https://github.com/JohannPaezU/MISW4501-MediSupply/wiki/Modelo-de-componentes-S4<br>• Modelo de datos:<br>https://github.com/JohannPaezU/MISW4501-MediSupply/wiki/Modelo-de-datos-S4 |
-| **Esfuerzo estimado** | Se espera realizar el experimento en 5 días con 2.5 horas/hombre por día. |
+| **Esfuerzo estimado** | Se espera realizar el experimento en 6 días con 2.5 horas/hombre por día. |
 
 ***
 
