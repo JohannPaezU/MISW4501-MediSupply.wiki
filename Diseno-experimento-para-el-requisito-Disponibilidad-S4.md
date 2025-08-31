@@ -39,7 +39,7 @@
 
 | **Microservicio** | **Propósito y comportamiento esperado** | **Tecnología Asociada** |
 |-------------------|------------------------------------------|-------------------------|
-| Gestor de Pedidos | El propósito de este componente es exponer los endpoints que permiten el acceso a la información relacionada con los pedidos y compras de los usuarios, proporcionando una interfaz confiable y estandarizada para su consulta. | • Python<br>• FastAPI<br>• SQLAlchemy<br>• Pydantic <br>• Celery |
+| Gestor de Pedidos | El propósito de este componente es exponer los endpoints que permiten el acceso a la información relacionada con los pedidos de los usuarios, proporcionando una interfaz confiable y estandarizada para su consulta. | • Python<br>• FastAPI<br>• SQLAlchemy<br>• Pydantic <br>• Celery |
 | Monitor | El propósito es ser un intermediario que envía los mensajes correspondientes a la cola de los receptores a través de la plataforma de mensajes y adicionalmente comprueba que los componentes están disponibles, esto también se hace a través de una cola. Se espera que en caso de fallos realice una notificación del servicio afectado. | • Python<br>• FastAPI<br>• Pydantic <br>• Celery |
 | Plataforma de Mensajes | Microservicio encargado de gestionar los mensajes de solicitud y respuesta desde los microservicios monitor y gestor de pedidos. | • Python<br>• FastAPI<br>• Pydantic <br>• Celery |
 
