@@ -15,7 +15,7 @@
 
 ---
 
-## 🔒 Seguridad (Confidencialidad)  
+## Seguridad (Confidencialidad)  
 
 ### **Táctica aplicada 1:** Autenticación (Autenticar actores)  
 
