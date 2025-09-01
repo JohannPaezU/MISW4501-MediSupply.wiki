@@ -1,6 +1,6 @@
 # Arquitectura: Disponibilidad y Seguridad
 
-## 🟢 Disponibilidad  
+## Disponibilidad  
 ### **Táctica aplicada:** Monitor  
 
 #### Qué es y cómo se ve en el diagrama  
