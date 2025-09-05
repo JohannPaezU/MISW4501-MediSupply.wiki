@@ -1,6 +1,33 @@
 ### Proyecto del curso
 
-#### 🚀 Semana 4
+#### 🚀 Semana 5
+* Documento de arquitectura refinado y detallado:
+    * [Vista funcional: modelo de componentes](Modelo-de-componentes-S5)
+    * [Vista despliegue: modelo de despliegue](Modelo-de-despliegue-S5)
+    * [Vista de información: modelo de datos](Modelo-de-datos-S5)
+    * [Razonamiento y patrones para diseñar los modelos](Razonamiento-y-patrones-para-modelos-S5)
+
+* Diseño final de experimentos de arquitectura:
+    * [Diseño del experimento para el requisito de Disponibilidad](Diseno-experimento-para-el-requisito-Disponibilidad-S5)
+    * [Diseño del experimento para el requisito de Seguridad](Diseno-experimento-para-el-requisito-Seguridad-S5)
+
+* Estrategia de pruebas refinada V3:
+    * [Aplicación bajo pruebas](Aplicación-Bajo-Pruebas-S5)
+    * [Contexto de la estrategia de pruebas](Contexto-de-la-estrategia-de-pruebas-S5)
+
+* Boards del proyecto:
+    * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1)
+        * Gestión de actividades de la semana 5
+    * [Backlog general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+        * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
+        * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
+        * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
+
+
+
+<details>
+<summary> 🚀 Semana 4</summary>
+
 * Escenarios de calidad:
     * [ASR para el requisito: Disponibilidad](ASR-para-el-requisito-Disponibilidad-S4)
     * [ASR para el requisito: Seguridad](ASR-para-el-requisito-Seguridad-S4)
@@ -29,6 +56,7 @@
         * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
         * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
         * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
+</details>
 
 ***
 
