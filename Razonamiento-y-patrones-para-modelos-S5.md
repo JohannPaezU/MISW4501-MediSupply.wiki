@@ -15,7 +15,12 @@
 
 ***
 
-Juan
+<h1><span class="selected">🚀 Razonamiento y Patrones para el Diseño de Despliegue</span></h1><p><span class="selected">A continuación, se detalla el razonamiento detrás de las decisiones de arquitectura de despliegue, vinculando las tácticas seleccionadas con los nodos y flujos de comunicación del diagrama, y cómo estas implementan los Atributos de Calidad de Disponibilidad y Seguridad.</span></p><h3><span class="selected">💡 Disponibilidad</span></h3>
+Táctica aplicada | Consiste en | Razonamiento sobre las decisiones de arquitectura
+-- | -- | --
+#1: Detección de fallas (Monitor) | • Un conjunto de servicios dedicados a la observabilidad (Servicios de Observabilidad (Monitor)) que centraliza la recolección de métricas, logs y trazas.<br>• El monitoreo es un proceso pasivo que no interfiere con las operaciones; su función es proporcionar visibilidad y alertar sobre anomalías. | • Diagnóstico Rápido y Centralizado: Concentrar toda la telemetría en un único punto reduce drásticamente el tiempo necesario para identificar la causa raíz de un problema (MTTR).<br>• Detección Proactiva: Permite configurar alertas automáticas basadas en umbrales de rendimiento, posibilitando actuar antes de que una falla impacte a los usuarios.<br>• Gobernanza Operativa: Facilita una visión unificada del estado del sistema para tomar decisiones informadas sobre escalabilidad y optimización.
+#2: Múltiples copias de computación (Manejo de Recursos) | • Nivel de Servicio: Cada microservicio se despliega en GKE con HPA >= 2 para garantizar un mínimo de dos réplicas activas.<br>• Nivel de Infraestructura: Los nodos del clúster de GKE se distribuyen en al menos dos zonas de disponibilidad.<br>• Nivel de Datos: Se mantiene una réplica de lectura de la base de datos (Cloud SQL Replica) en una región geográfica separada para recuperación ante desastres (DR). | • Resiliencia ante Fallas de Aplicación: Si una réplica falla, el tráfico se redirige automáticamente a las réplicas saludables sin interrupción del servicio.<br>• Resiliencia ante Fallas de Infraestructura Zonal: Protege contra la caída de un centro de datos completo, manteniendo la aplicación en funcionamiento desde las zonas operativas.<br>• Continuidad del Negocio (DR): La réplica de base de datos en otra región es clave para restaurar el servicio, minimizando la pérdida de datos y el tiempo de inactividad.
+
 
 ***
 
