@@ -70,3 +70,25 @@
 
 ### Distribución de actividades por integrante (Detallado)
 
+#### Actividades y tiempos
+
+- **Preparación y Configuración del Ambiente (7h)**  
+  Instalación de librerías, configuración de la base de datos para usuarios/inventario y puesta a punto de logs de seguridad.  
+
+- **Desarrollo de Microservicios (22h)**  
+  Implementación del Registro (usuarios), Autorizador (OTP, JWT) y Gestor de Inventario con validación de tokens en cada operación.  
+
+- **Integración de Componentes (9h)**  
+  Flujo completo de autenticación y autorización: registro → login con OTP → generación y validación de JWT → acceso controlado al inventario.  
+
+- **Pruebas (12h)**  
+  Pruebas de simulaciones de intrusión (intentos con credenciales inválidas, tokens caducados o manipulados).  
+
+- **Monitoreo y Validación de Seguridad (6h)**  
+  Registro y análisis de accesos, validación de intentos fallidos y simulación de ataques básicos como fuerza bruta simple.  
+
+- **Análisis de Resultados y Documentación (4h)**  
+  Consolidación de métricas de confidencialidad e integridad, redacción del reporte y hallazgos clave.  
+
+![](https://github.com/user-attachments/assets/0dda9548-4736-464a-9a7b-69ac3135464d)
+
