@@ -204,7 +204,8 @@ No se contempla la contratación de personal externo. El equipo interno asumirá
 
 La siguiente gráfica resume de forma visual cómo se distribuye el esfuerzo del equipo durante las semanas **9 a 16**:
 
-<img width="1512" height="880" alt="Figure_1" src="https://github.com/user-attachments/assets/19e82d9b-8e06-46d4-8717-d5c76231520b" />
+![](https://github.com/user-attachments/assets/19e82d9b-8e06-46d4-8717-d5c76231520b)
+Enlace en HD: https://github.com/user-attachments/assets/19e82d9b-8e06-46d4-8717-d5c76231520b
 
 - **Distribución de esfuerzo por roles (arriba izquierda):** Se observa una participación **equilibrada de todos los roles** (Backend Devs, QA Engineer, Fullstack Dev, Product Owner/QA Lead), cada uno aportando una hora semanal. Esto asegura que cada sprint tenga cobertura técnica, validación funcional y priorización estratégica.
   
