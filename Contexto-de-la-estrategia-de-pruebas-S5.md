@@ -198,3 +198,20 @@ No se contempla la contratación de personal externo. El equipo interno asumirá
 ---
 
 > Con esta planificación, cada sprint tiene **entregables claros** (suite de pruebas, reporte, cobertura) y **asignación de carga semanal explícita**. Esto ayuda a rastrear avance y medir calidad del sistema.
+
+
+## 2.6. Análisis de la Gráfica de Distribución de Esfuerzo
+
+La siguiente gráfica resume de forma visual cómo se distribuye el esfuerzo del equipo durante las semanas **9 a 16**:
+
+<img width="1512" height="880" alt="Figure_1" src="https://github.com/user-attachments/assets/19e82d9b-8e06-46d4-8717-d5c76231520b" />
+
+- **Distribución de esfuerzo por roles (arriba izquierda):** Se observa una participación **equilibrada de todos los roles** (Backend Devs, QA Engineer, Fullstack Dev, Product Owner/QA Lead), cada uno aportando una hora semanal. Esto asegura que cada sprint tenga cobertura técnica, validación funcional y priorización estratégica.
+  
+- **Horas por semana (arriba derecha):** Se mantiene una carga constante de **4 horas semanales** para actividades de pruebas, lo que facilita la planificación y el seguimiento de avances.
+  
+- **Distribución de prioridades de HU (abajo izquierda):** La mayoría de historias de usuario son de **alta prioridad**, enfocadas en funcionalidades críticas como pedidos, inventario y rutas de entrega. Esto refleja un enfoque en la calidad de los módulos de mayor impacto.
+  
+- **Distribución de niveles de prueba (abajo derecha):** Destaca que **40% del esfuerzo** se dedica a pruebas **unitarias e integración**, reforzando la base de la pirámide de pruebas. Los escenarios **E2E y aceptación** ocupan 20% cada uno, lo que equilibra pruebas automáticas y manuales.
+
+En conjunto, esta gráfica respalda que la estrategia de pruebas se alinea con buenas prácticas: **foco en pruebas unitarias, automatización progresiva, priorización de funcionalidades críticas y balance de carga por rol**. 
