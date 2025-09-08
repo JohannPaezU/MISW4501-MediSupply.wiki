@@ -7,7 +7,7 @@
     * [Vista de información: modelo de datos](Modelo-de-datos-S5)
     * [Razonamiento y patrones para diseñar los modelos](Razonamiento-y-patrones-para-modelos-S5)
 
-* Diseño final de experimentos de arquitectura:
+* Diseño final refinado de experimentos de arquitectura:
     * [Diseño del experimento para el requisito de Disponibilidad](Diseno-experimento-para-el-requisito-Disponibilidad-S5)
     * [Diseño del experimento para el requisito de Seguridad](Diseno-experimento-para-el-requisito-Seguridad-S5)
 
