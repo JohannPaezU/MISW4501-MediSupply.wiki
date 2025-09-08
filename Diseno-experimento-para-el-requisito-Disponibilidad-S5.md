@@ -1,6 +1,6 @@
 ### Experimento de Disponibilidad
 
-| Título del experimento | Experimento de Seguridad |
+| Título del experimento | Experimento de Disponibilidad |
 |------------------------|--------------------------|
 | **Propósito del experimento** | El objetivo del experimento es validar que la arquitectura propuesta garantiza la disponibilidad de la información, asegurando que los usuarios puedan acceder a sus datos de manera oportuna y confiable al utilizar el servicio de consulta y gestión de pedidos. |
 | **Resultados esperados** | Se espera que el servicio de consulta de pedidos mantenga una disponibilidad continua, la cual será verificada mediante un componente de monitoreo. Esto permitirá validar que la arquitectura implementada incorpora las medidas necesarias para garantizar el acceso confiable y permanente a la información de los pedidos. |
@@ -69,3 +69,25 @@
 ***
 
 ### Distribución de actividades por integrante (Detallado)
+
+#### Actividades y tiempos
+
+- **Preparación y Configuración del Ambiente (6h)**  
+  Instalación de dependencias, configuración del repositorio y puesta a punto del entorno de ejecución.  
+
+- **Desarrollo de Microservicios (20h)**  
+  Construcción del Gestor de Pedidos, Monitor y Plataforma de Mensajes, asegurando comunicación asíncrona mediante colas.  
+
+- **Integración de Componentes (10h)**  
+  Conexión de los microservicios y validación del flujo completo de peticiones con Redis y Celery.  
+
+- **Pruebas (12h)**  
+  Pruebas para verificar la resiliencia ante fallos y la correcta detección de indisponibilidades.  
+
+- **Monitoreo y Métricas (6h)**  
+  Configuración de logs, recolección de métricas y validación de detección temprana de fallos.  
+
+- **Análisis de Resultados y Documentación (6h)**  
+  Consolidación de resultados, redacción del reporte final y conclusiones sobre la disponibilidad alcanzada. 
+
+![](https://github.com/user-attachments/assets/26579c83-b49b-4715-98cc-1590187c8a21)
