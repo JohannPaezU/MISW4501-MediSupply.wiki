@@ -31,6 +31,19 @@
 | #2: Múltiples Copias de Computación (Manejo de Recursos) | • A Nivel de Servicio: Cada microservicio se despliega en el clúster de GKE con una configuración de HPA >= 2, garantizando un mínimo de dos réplicas activas.<br><br>• A Nivel de Infraestructura: Los nodos del clúster de GKE se distribuyen en al menos dos zonas de disponibilidad distintas dentro de la región primaria.<br><br>• A Nivel de Datos: Se mantiene una réplica de lectura de la base de datos (Cloud SQL Replica) en una región geográfica separada (us-east1) para la recuperación ante desastres (DR). | • Resiliencia ante Fallas de Aplicación: Si una réplica de un microservicio falla, el tráfico es redirigido automáticamente a las réplicas saludables sin interrupción del servicio. El HPA se encarga de levantar una nueva réplica para mantener el estado deseado.<br><br>• Resiliencia ante Fallas de Infraestructura Zonal: La distribución de nodos en múltiples zonas protege contra la caída de un centro de datos completo. La aplicación sigue funcionando desde las zonas operativas.<br><br>• Continuidad del Negocio (DR): La réplica de base de datos en otra región es la pieza clave para la recuperación ante un desastre que afecte a toda la región primaria. Permite restaurar el servicio en la región de DR, minimizando la pérdida de datos y el tiempo de inactividad (RTO/RPO bajos).|
 
 
-***
+# Razonamiento y patrones para diseñar el modelo de datos
 
-Julian
+## Disponibilidad
+
+| **Táctica aplicada** | **Consiste en** | **Razonamiento sobre las decisiones de arquitectura** |
+|----------------------|-----------------|------------------------------------------------------|
+| **Monitor (Detección de fallas)** | • Un componente dedicado (**Monitor**) que recibe los estados y eventos operativos de los servicios a través de un canal asíncrono (**Event Emitter**).<br>• No participa en la lógica de negocio: su único propósito es visibilidad y alerta. | • **Observabilidad centralizada:** Centralizar la recolección de métricas y eventos en un único punto reduce la dispersión de información y facilita el diagnóstico.<br>• **No intrusivo:** Consume eventos sin intervenir en flujos síncronos; no agrega latencia ni se convierte en cuello de botella.<br>• **Continuidad de información:** Recibir todos los eventos por un canal común permite reconstruir el contexto y acortar tiempos de recuperación (MTTR).<br>• **Gobernanza operativa:** Facilita la creación de tableros y alertas estandarizados con umbrales claros. |
+
+---
+
+## Seguridad (Confidencialidad)
+
+| **Táctica aplicada** | **Consiste en** | **Razonamiento sobre las decisiones de arquitectura** |
+|----------------------|-----------------|------------------------------------------------------|
+| **Autenticación (Autenticar actores)** | • Los usuarios solicitan acceso al **Authorization Service**, que emite un **Authorization Token**.<br>• El **API Gateway** valida el token antes de permitir acceso a servicios internos. | • **Control en el perímetro:** Verificar identidad en el Gateway evita que tráfico no autenticado alcance el backend.<br>• **Separación de responsabilidades:** Mantener un servicio de autorización independiente facilita escalar, auditar y modificar políticas sin afectar el enrutamiento.<br>• **Política uniforme:** Un único punto de validación asegura consistencia de reglas (expiración, scopes) en todo el ecosistema. |
+| **Certificación (Confianza servicio a servicio)** | • El **API Gateway** solicita y recibe certificados del **Certification Service** para habilitar cifrado y autenticación mutua (mTLS) en comunicaciones internas. | • **Confianza interna:** Los certificados autentican servicios y evitan suplantación dentro de la red.<br>• **Gestión centralizada:** El ciclo de vida (emisión, renovación, revocación) de certificados se estandariza, reduciendo riesgos operativos.<br>• **Seguridad de extremo a extremo:** Integrar la certificación en el perímetro refuerza la protección desde el cliente hasta cada microservicio. |
