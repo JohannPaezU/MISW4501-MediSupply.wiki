@@ -1,6 +1,33 @@
 ### Proyecto del curso
 
-#### 🚀 Semana 5
+#### 🚀 Semana 6
+* Experimentos de arquitectura:
+    * [Ejecución de experimento de Disponibilidad](http://google.com)
+    * [Ejecución de experimento de Seguridad](http://google.com)
+
+* Prototipos:
+    * [Prototipos versiób web](http://google.com)
+    * [Prototipos versiób móvil](http://google.com)
+
+* Documento de arquitectura ajustado:
+    * [Vista funcional: modelo de componentes](Modelo-de-componentes-S6)
+    * [Vista despliegue: modelo de despliegue](Modelo-de-despliegue-S6)
+    * [Vista de información: modelo de datos](Modelo-de-datos-S6)
+
+* Boards del proyecto:
+    * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1)
+        * [Gestión de actividades de la semana 6](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%20166&sprints=166)
+    * [Backlog general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+        * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
+        * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
+        * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
+
+
+
+
+<details>
+<summary> 🚀 Semana 5</summary>
+
 * Documento de arquitectura refinado y detallado:
     * [Vista funcional: modelo de componentes](Modelo-de-componentes-S5)
     * [Vista despliegue: modelo de despliegue](Modelo-de-despliegue-S5)
@@ -23,7 +50,9 @@
         * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
         * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
 
+</details>
 
+***
 
 <details>
 <summary> 🚀 Semana 4</summary>
