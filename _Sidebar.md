@@ -6,8 +6,8 @@
     * [Ejecución de experimento de Seguridad](http://google.com)
 
 * Prototipos:
-    * [Prototipos versiób web](http://google.com)
-    * [Prototipos versiób móvil](http://google.com)
+    * [Prototipos versión web](http://google.com)
+    * [Prototipos versión móvil](http://google.com)
 
 * Documento de arquitectura ajustado:
     * [Vista funcional: modelo de componentes](Modelo-de-componentes-S6)
@@ -21,8 +21,6 @@
         * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
         * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
         * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
-
-
 
 
 <details>
