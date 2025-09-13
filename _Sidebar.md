@@ -2,8 +2,8 @@
 
 #### 🚀 Semana 6
 * Experimentos de arquitectura:
-    * [Ejecución de experimento de Disponibilidad](http://google.com)
-    * [Ejecución de experimento de Seguridad](http://google.com)
+    * [Ejecución de experimento de Disponibilidad](https://github.com/JohannPaezU/MISW4501-Experimento-Disponibilidad)
+    * [Ejecución de experimento de Seguridad](https://github.com/mpadillae/MISW4501-Experimento-Seguridad)
 
 * Prototipos:
     * [Prototipos versión web](http://google.com)
