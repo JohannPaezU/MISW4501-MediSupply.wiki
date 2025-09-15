@@ -1,4 +1,4 @@
-### Modelo de componentes refinado
+### Modelo de despliegue refinado
 
 ![](https://github.com/user-attachments/assets/c73a413f-1144-40b1-84d2-df368e90d009)
 |:--:| 
