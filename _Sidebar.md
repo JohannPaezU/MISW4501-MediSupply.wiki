@@ -6,7 +6,7 @@
     * [Ejecución de experimento de Seguridad](https://github.com/mpadillae/MISW4501-Experimento-Seguridad)
 
 * Prototipos:
-    * [Prototipos versión web](http://google.com)
+    * [Prototipos versión web](https://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=7-874&t=9yAmLzAZiQjFTiaj-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=7%3A874)
     * [Prototipos versión móvil](http://google.com)
 
 * Documento de arquitectura ajustado:
