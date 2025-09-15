@@ -7,6 +7,7 @@
 
 * Prototipos:
     * [Prototipos versión web](https://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=7-874&t=9yAmLzAZiQjFTiaj-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=7%3A874)
+    * [Prototipos versión web (Modo edicion)](https://www.figma.com/design/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=1-2&t=5zhXedqWF6F83hsf-1)
     * [Prototipos versión móvil](http://google.com)
 
 * Documento de arquitectura ajustado:
