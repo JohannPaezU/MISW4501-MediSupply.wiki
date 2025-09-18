@@ -1,6 +1,39 @@
 ### Proyecto del curso
 
-#### 🚀 Semana 6
+#### 🚀 Semana 7
+
+* Prototipos (versión final):
+    * [Prototipo final: versión web](https://google.com)
+    * [Prototipo final: versión web (Modo edicion)](https://google.com)
+    * [Prototipo final: versión móvil](https://google.com)
+    * [Prototipo final: versión móvil (Modo edición)](https://google.com)
+
+* Resultados finales de los experimentos de arquitectura:
+    * [Ejecución de experimento de Disponibilidad](https://github.com/JohannPaezU/MISW4501-Experimento-Disponibilidad)
+        * [Evidencias y análisis de resultados](Evidencias-analisis-disponibilidad-S7)
+    * [Ejecución de experimento de Seguridad](https://github.com/mpadillae/MISW4501-Experimento-Seguridad)
+        * [Evidencias y análisis de resultados](Evidencias-analisis-seguridad-S7)
+
+* Documento de arquitectura ajustado:
+    * [Versión final de los modelos de arquitectura](Version-fina-modelos-arquitectura-S7)
+
+* Plan de trabajo Proyecto Final 2 (versión inicial):
+    * [Plan de trabajo para los sprints 1, 2 y 3](Plan-de-trabajo-sprints-1-2-3-S7)
+    * [Historias de usuario refinadas - Sprint 1](Historias-de-usuario-refinadas-Sprint1-S7)
+
+* Boards del proyecto:
+    * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1)
+        * Gestión de actividades de la semana 7
+    * [Backlog general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+        * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
+        * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
+        * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
+
+***
+
+
+<details>
+<summary> 🚀 Semana 6</summary>
 * Experimentos de arquitectura:
     * [Ejecución de experimento de Disponibilidad](https://github.com/JohannPaezU/MISW4501-Experimento-Disponibilidad)
     * [Ejecución de experimento de Seguridad](https://github.com/mpadillae/MISW4501-Experimento-Seguridad)
@@ -23,6 +56,8 @@
         * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
         * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
         * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
+
+</details>
 
 ***
 
