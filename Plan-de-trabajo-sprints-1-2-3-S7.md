@@ -58,10 +58,10 @@ Funcionalidades fundamentales para establecer la base del sistema:
 
 | ID Historia | Título | Descripción | Estimación |
 |-------------|--------|-------------|------------|
-| [HU02](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-71) | Registro de proveedores y productos | Registrar proveedores y cargar productos individual/masivo con certificados | 5 puntos |
-| [HU05](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-74) | Consulta de productos en bodegas | Consultar y localizar productos con detalles de lote y ubicación | 3 puntos |
-| [HU11](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-45) | Registro de cliente | Registro de clientes institucionales en app móvil | 5 puntos |
-| [HU03](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-72) | Registro de vendedores | Registrar vendedores y asignar planes de venta | 5 puntos |
+| [HU02](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-71) | Registro de proveedores y carga de productos (individual y masivo) | Como administrador, quiero poder registrar proveedores y cargar productos de forma individual o masiva (CSV/Excel), con fichas técnicas, certificados sanitarios y condiciones de almacenamiento, para garantizar que el catálogo esté actualizado y cumpla normativas regulatorias | 5 puntos |
+| [HU05](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-74) | Consulta y localización de productos en bodegas | Como operador logístico, quiero poder consultar y localizar productos en bodegas en menos de 1 segundo, con detalle de lote, fecha de vencimiento, condiciones y ubicación física, para agilizar la preparación de pedidos y reducir errores | 3 puntos |
+| [HU11](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-45) | Registro de cliente | Como cliente institucional, quiero registrarme en la aplicación móvil de MediSupply, para poder acceder al catálogo de productos, crear pedidos y dar seguimiento a mis entregas de forma autónoma. | 5 puntos |
+| [HU03](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-72) | Registro de vendedores y creación de planes de venta | Como gerente comercial, quiero poder registrar vendedores y asignarles planes de venta por producto, región y periodo, para monitorear el cumplimiento de metas y optimizar la estrategia comercial | 5 puntos |
 
 ### 🔧 Tareas técnicas del Sprint 1
 - [ ] ⚙️ Configuración inicial del proyecto
@@ -81,8 +81,6 @@ Funcionalidades fundamentales para establecer la base del sistema:
 | **CI/CD Pipeline** | GitHub Actions configurado con pruebas automatizadas | Juan Cervantes |
 
 ### ⚠️ Riesgos identificados
-- **Riesgo técnico**: Complejidad del algoritmo de optimización de rutas → *Mitigación*: Usar librerías existentes (OR-Tools)
-- **Riesgo de cronograma**: Integración de IA para procesamiento de video → *Mitigación*: Implementar MVP primero, IA como mejora
 - **Riesgo de recursos**: Disponibilidad del equipo en fechas académicas → *Mitigación*: Buffer de 1 día por sprint
 
 ---
@@ -93,7 +91,7 @@ Funcionalidades fundamentales para establecer la base del sistema:
 - Implementar funcionalidades comerciales y de visitas
 - Desarrollar módulo de pedidos con validación de inventario
 - Crear sistema de rutas y optimización logística
-- Integrar procesamiento de video con IA
+- Integrar procesamiento de video
 
 ### ⏰ Duración
 - **Duración**: 2 semanas
@@ -103,11 +101,11 @@ Funcionalidades comerciales y de pedidos:
 
 | ID Historia | Título | Descripción | Estimación |
 |-------------|--------|-------------|------------|
-| [HU06](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-51) | Consulta de clientes por vendedores | Consultar lista de clientes asignados con contacto y ubicación | 3 puntos |
-| [HU07](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-52) | Consulta de ruta de visita | Consultar ruta de visitas con tiempos de desplazamiento | 3 puntos |
-| [HU08](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-53) | Registro de visita de cliente | Registrar visitas con observaciones y evidencias | 5 puntos |
-| [HU09](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-54) | Creación de pedido con inventario real | Crear pedidos validando inventario en tiempo real | 5 puntos |
-| [HU10](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-55) | Procesamiento de video IA | Procesar video de visitas para generar recomendaciones | 5 puntos | 
+| [HU06](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-51) | Consulta de clientes por parte de los vendedores | Como usuario comercial, quiero consultar mi lista de clientes asignados con su información de contacto y ubicación para preparar mis visitas y priorizarlas según la importancia del cliente. | 3 puntos |
+| [HU07](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-52) | Consulta de ruta de visita por fecha | Como usuario comercial, quiero consultar mi ruta de visitas de una fecha específica con tiempos estimados de desplazamiento, para organizar mi jornada y optimizar el itinerario. | 3 puntos |
+| [HU08](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-53) | Registro de la visita de un cliente | Como usuario comercial, quiero registrar la visita realizada a un cliente incluyendo observaciones, fecha y evidencia, para llevar un historial confiable de mis interacciones. | 5 puntos |
+| [HU09](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-54) | Creación de un pedido en línea con consulta de inventario en tiempo real | Como usuario comercial, quiero crear pedidos desde la aplicación móvil validando la disponibilidad de inventario en tiempo real, para garantizar compromisos confiables de entrega al cliente. | 5 puntos |
+| [HU10](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-55) | Procesamiento de video y generación de recomendación | Como usuario comercial, quiero adjuntar un video corto al registrar una visita, para que el sistema lo procese y me genere recomendaciones sobre productos o necesidades del cliente. | 5 puntos | 
 
 ### 🔧 Tareas técnicas del Sprint 2
 - [ ] 🚀 Desarrollo de funcionalidades avanzadas
@@ -136,7 +134,7 @@ Funcionalidades comerciales y de pedidos:
 
 ### 🎯 Objetivos del Sprint 3
 - Completar funcionalidades de cliente y entrega
-- Implementar sistema de reportes y analytics
+- Implementar sistema de reportes
 - Optimizar rendimiento y generar rutas automáticas
 - Preparar sistema para producción con monitoreo
 
@@ -148,11 +146,11 @@ Funcionalidades finales y optimización:
 
 | ID Historia | Título | Descripción | Estimación | 
 |-------------|--------|-------------|------------|
-| [HU01](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-75) | Generación de rutas de entrega | Generar rutas óptimas < 3 seg con tracking en tiempo real | 5 puntos |
-| [HU12](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-46) | Creación de pedido por cliente | Cliente crea pedidos desde app móvil | 5 puntos | 
-| [HU13](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-47) | Consulta estado de pedidos | Consultar progreso de pedidos por cliente | 3 puntos | 
-| [HU14](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-48) | Consulta entregas programadas | Consultar entregas programadas por cliente | 3 puntos | 
-| [HU04](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-73) | Reportes comerciales | Reportes e informes por vendedor y zona | 3 puntos |
+| [HU01](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-75) | Generación de rutas de entrega | Como planificador logístico, quiero poder generar rutas de entrega óptimas en menos de 3 segundos y visualizar en tiempo real la ubicación de los camiones, para garantizar entregas en los tiempos comprometidos y reducir costos logísticos. | 5 puntos |
+| [HU12](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-46) | Creación de pedido por cliente | Como cliente institucional, quiero poder crear un pedido desde la aplicación móvil, para adquirir insumos médicos de manera ágil y segura sin depender de un asesor comercial. | 5 puntos | 
+| [HU13](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-47) | Consulta estado de pedidos | Como cliente institucional, quiero consultar en la aplicación móvil el estado actual de mis pedidos, para conocer su progreso y anticipar acciones logísticas en mi institución. | 3 puntos | 
+| [HU14](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-48) | Consulta entregas programadas | Como cliente institucional, quiero consultar las entregas programadas en la aplicación móvil, para organizar la recepción de insumos y coordinar recursos internos de mi institución. | 3 puntos | 
+| [HU04](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-73) | Consulta de reportes e informes de los vendedores | Como director comercial, quiero poder consultar reportes e informes por vendedor y zona geográfica, para evaluar desempeño, comparar resultados y tomar decisiones basadas en datos | 3 puntos |
 
 ### 🔧 Tareas técnicas del Sprint 3
 - [ ] ✅ Finalización de todas las funcionalidades
@@ -182,12 +180,12 @@ Funcionalidades finales y optimización:
 
 ### 👥 Equipo de desarrollo
 
-| Rol | Nombre | Responsabilidades |
-|-----|--------|------------------|
-| **Product Owner** | Miguel Fernando Padilla Espino | Gestión del backlog, definición de requisitos, módulos de cliente |
-| **Scrum Master** | Johann Sebastian Páez Campos | Facilitación de ceremonias, eliminación de impedimentos, módulos comerciales |
-| **Lead Developer** | Juan Sebastian Cervantes Restrepo | Arquitectura del sistema, módulos de logística y administración |
-| **QA/Developer** | Julián Oliveros Forero | Pruebas y control de calidad, desarrollo de componentes |
+| Rol | Nombre | 
+|-----|--------|
+| **Developer** | Miguel Fernando Padilla Espino |
+| **Developer** | Johann Sebastian Páez Campos | 
+| **Developer** | Juan Sebastian Cervantes Restrepo | 
+| **Developer** | Julián Oliveros Forero | 
 
 ### 🔧 Herramientas y tecnologías
 
@@ -220,27 +218,24 @@ Funcionalidades finales y optimización:
 ## ✅ Criterios de éxito
 
 ### 📊 Métricas de calidad
-- **Cobertura de pruebas**: ≥ 80% en backend, ≥ 70% en frontend
+- **Cobertura de pruebas**: ≥ 70% en backend, ≥ 70% en frontend
 - **Tiempo de respuesta**: < 3 segundos para consultas de inventario
 - **Disponibilidad del sistema**: ≥ 99.5% uptime en producción
-- **Satisfacción del usuario**: ≥ 4.0/5.0 en pruebas de usabilidad
 - **Calidad del código**: Grade A en SonarQube, 0 vulnerabilidades críticas
 
 ### 🎯 Criterios de aceptación del proyecto
 - **Funcionalidad completa**: Todas las 14 historias de usuario implementadas y probadas
 - **Rendimiento objetivo**: Generación de rutas < 3 seg, consultas inventario < 1 seg
 - **Integración exitosa**: Módulos web, móvil y backend funcionando en conjunto
-- **Despliegue funcional**: Sistema desplegado en GCP con monitoreo activo
-- **Documentación completa**: Manual técnico y de usuario entregados
+- **Despliegue funcional**: Sistema desplegado en GCP
 - **Pruebas exitosas**: Todas las pruebas E2E pasando en ambiente de staging
 
 ### ✅ Definition of Done
 - [ ] **Código completado**: Feature implementada según especificaciones
 - [ ] **Pruebas automatizadas**: Unitarias, integración y E2E pasando al 100%
-- [ ] **Code review aprobado**: Al menos 2 revisiones de código por desarrollador
-- [ ] **Documentación actualizada**: API docs y readme técnico actualizados
+- [ ] **Code review aprobado**: Al menos 1 revisión de código por desarrollador
 - [ ] **Despliegue exitoso**: Feature funcionando en ambiente de staging
-- [ ] **Pruebas de aceptación**: Product Owner valida y acepta la funcionalidad
+- [ ] **Pruebas de aceptación**: Usuario valida y acepta la funcionalidad
 
 ---
 
@@ -249,10 +244,8 @@ Funcionalidades finales y optimización:
 ### 🔧 Riesgos técnicos
 | Riesgo | Probabilidad | Impacto | Plan de Mitigación |
 |--------|--------------|---------|-------------------|
-| **Complejidad algoritmo rutas** | Media | Alto | Usar librerías probadas (OR-Tools), implementar MVP primero |
 | **Integración móvil-backend** | Media | Medio | APIs bien documentadas, pruebas de integración continuas |
 | **Rendimiento en tiempo real** | Alta | Alto | Cache distribuido, optimización DB, load testing temprano |
-| **Procesamiento de video IA** | Alta | Medio | Implementar como feature opcional, usar servicios cloud existentes |
 | **Escalabilidad en GCP** | Baja | Alto | Arquitectura cloud-native, auto-scaling configurado |
 
 ### ⏰ Riesgos de cronograma
