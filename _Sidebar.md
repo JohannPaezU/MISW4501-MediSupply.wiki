@@ -34,6 +34,7 @@
 
 <details>
 <summary> 🚀 Semana 6</summary>
+
 * Experimentos de arquitectura:
     * [Ejecución de experimento de Disponibilidad](https://github.com/JohannPaezU/MISW4501-Experimento-Disponibilidad)
     * [Ejecución de experimento de Seguridad](https://github.com/mpadillae/MISW4501-Experimento-Seguridad)
