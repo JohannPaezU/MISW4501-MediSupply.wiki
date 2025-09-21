@@ -1,5 +1,16 @@
 # Experimento de Disponibilidad – Evidencias, Análisis y Conclusiones
 
+## 📋 Tabla de Contenidos
+
+- [📌 Evidencias](#-evidencias)
+  - [🔹 Escenario 1 – Disponibilidad insuficiente (70% vs 90%)](#-escenario-1--disponibilidad-insuficiente-70-vs-90)
+  - [🔹 Escenario 2 – Disponibilidad suficiente (90% vs 80%)](#-escenario-2--disponibilidad-suficiente-90-vs-80)
+  - [🔹 Pruebas de carga concurrente](#-pruebas-de-carga-concurrente)
+- [📊 Análisis de Resultados](#-análisis-de-resultados)
+- [🎯 Cumplimiento de la hipótesis de diseño](#-cumplimiento-de-la-hipótesis-de-diseño)
+- [✅ Conclusiones](#-conclusiones)
+- [🎥 Demostración](#-demostración)
+
 ## 📌 Evidencias
 
 El experimento se validó a través de dos tipos de pruebas: **manuales con Postman** y **automatizadas con carga concurrente**. Para cada escenario se documentaron evidencias gráficas que respaldan los resultados.
@@ -68,7 +79,7 @@ Se ejecutaron **50 hilos con 10 peticiones cada uno (500 en total)** para evalua
 
 ---
 
-### Cumplimiento de la hipótesis de diseño
+## 🎯 Cumplimiento de la hipótesis de diseño
 
 La hipótesis de diseño planteaba que el uso de **colas de mensajería asíncronas** permitiría desacoplar los componentes críticos, mejorando la disponibilidad, y que un **monitor** garantizaría la detección temprana de fallas.
 
