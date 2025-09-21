@@ -1,6 +1,6 @@
 # Experimento de Seguridad – Evidencias, Análisis y Conclusiones
 
-## � Tabla de Contenidos
+## 📋 Tabla de Contenidos
 
 - [📌 Evidencias](#-evidencias)
   - [🔹 Registro de usuarios](#-registro-de-usuarios)
