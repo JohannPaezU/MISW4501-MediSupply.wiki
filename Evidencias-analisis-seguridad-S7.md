@@ -64,6 +64,24 @@ El experimento de seguridad se validó mediante la interacción con los microser
    - La separación de responsabilidades en tres microservicios (registro, autorizador e inventario) fortalece el **principio de mínimo privilegio**.  
    - Cada servicio cumple una función específica y depende de la validación de los demás para mantener la seguridad global.
 
+
+---
+
+### Cumplimiento de la hipótesis de diseño
+
+La hipótesis de diseño planteaba que, mediante un **autorizador** con OTP y JWT, únicamente los usuarios o servicios con los permisos adecuados podrían acceder al inventario de productos médicos, garantizando la **confidencialidad e integridad** de la información.
+
+Con base en la evidencia recopilada durante las pruebas:
+
+- El **Registro** permitió crear usuarios y almacenar credenciales encriptadas de forma confiable.  
+- El **Autorizador** gestionó correctamente la autenticación con OTP y la emisión de tokens JWT, rechazando intentos con credenciales inválidas o códigos OTP incorrectos.  
+- El **Gestor de Inventario** solo respondió a peticiones que incluyeran un token JWT válido y vigente, bloqueando accesos no autorizados o manipulados.  
+- Las pruebas de simulación de intrusiones (tokens caducados, modificados o credenciales inválidas) confirmaron que el sistema rechazó de forma adecuada dichos intentos.  
+
+✅ **Conclusión:** La hipótesis de diseño se cumplió.  
+El uso combinado de **OTP, JWT y validación estricta en cada microservicio** permitió garantizar la confidencialidad e integridad del inventario, asegurando que únicamente los usuarios autenticados y autorizados accedan a los datos sensibles.
+
+
 ---
 
 ## ✅ Conclusiones

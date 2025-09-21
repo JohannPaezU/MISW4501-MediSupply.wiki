@@ -68,6 +68,21 @@ Se ejecutaron **50 hilos con 10 peticiones cada uno (500 en total)** para evalua
 
 ---
 
+### Cumplimiento de la hipótesis de diseño
+
+La hipótesis de diseño planteaba que el uso de **colas de mensajería asíncronas** permitiría desacoplar los componentes críticos, mejorando la disponibilidad, y que un **monitor** garantizaría la detección temprana de fallas.
+
+Con base en la evidencia obtenida durante las pruebas:
+
+- El **servicio de consulta de pedidos** mantuvo disponibilidad continua bajo condiciones normales.  
+- El **monitor** detectó oportunamente los fallos simulados, confirmando la capacidad de recuperación y notificación.  
+- El uso de **Redis y Celery** como infraestructura de mensajería permitió gestionar la carga de solicitudes de manera confiable y sin interrupciones.  
+
+✅ **Conclusión:** La hipótesis de diseño se cumplió.  
+La integración de colas de mensajería junto con un sistema de monitoreo fortaleció la disponibilidad del sistema, validando que la arquitectura soporta interrupciones y asegura el acceso oportuno a la información de pedidos.
+
+---
+
 ## ✅ Conclusiones
 
 - El sistema implementa correctamente la táctica de **detección de fallas mediante monitoreo activo**, permitiendo identificar de manera proactiva niveles de disponibilidad insuficientes.  
