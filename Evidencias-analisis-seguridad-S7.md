@@ -1,6 +1,17 @@
 # Experimento de Seguridad – Evidencias, Análisis y Conclusiones
 
-## 📌 Evidencias
+## � Tabla de Contenidos
+
+- [�📌 Evidencias](#-evidencias)
+  - [🔹 Registro de usuarios](#-registro-de-usuarios)
+  - [🔹 Autenticación y OTP](#-autenticación-y-otp)
+  - [🔹 Acceso al inventario protegido](#-acceso-al-inventario-protegido)
+- [📊 Análisis de Resultados](#-análisis-de-resultados)
+- [🎯 Cumplimiento de la hipótesis de diseño](#-cumplimiento-de-la-hipótesis-de-diseño)
+- [✅ Conclusiones](#-conclusiones)
+- [🎥 Demostración](#-demostración)
+
+## �📌 Evidencias
 
 El experimento de seguridad se validó mediante la interacción con los microservicios de **Registro**, **Autorizador** y **Gestor de Inventario**, tanto desde la documentación automática de FastAPI como desde Postman. Se recopiló evidencia gráfica para demostrar la efectividad de los mecanismos de autenticación y autorización.
 
@@ -67,7 +78,7 @@ El experimento de seguridad se validó mediante la interacción con los microser
 
 ---
 
-### Cumplimiento de la hipótesis de diseño
+## 🎯 Cumplimiento de la hipótesis de diseño
 
 La hipótesis de diseño planteaba que, mediante un **autorizador** con OTP y JWT, únicamente los usuarios o servicios con los permisos adecuados podrían acceder al inventario de productos médicos, garantizando la **confidencialidad e integridad** de la información.
 
