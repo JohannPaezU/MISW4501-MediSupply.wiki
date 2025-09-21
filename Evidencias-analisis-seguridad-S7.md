@@ -2,7 +2,7 @@
 
 ## � Tabla de Contenidos
 
-- [�📌 Evidencias](#-evidencias)
+- [📌 Evidencias](#-evidencias)
   - [🔹 Registro de usuarios](#-registro-de-usuarios)
   - [🔹 Autenticación y OTP](#-autenticación-y-otp)
   - [🔹 Acceso al inventario protegido](#-acceso-al-inventario-protegido)
@@ -11,7 +11,7 @@
 - [✅ Conclusiones](#-conclusiones)
 - [🎥 Demostración](#-demostración)
 
-## �📌 Evidencias
+## 📌 Evidencias
 
 El experimento de seguridad se validó mediante la interacción con los microservicios de **Registro**, **Autorizador** y **Gestor de Inventario**, tanto desde la documentación automática de FastAPI como desde Postman. Se recopiló evidencia gráfica para demostrar la efectividad de los mecanismos de autenticación y autorización.
 
