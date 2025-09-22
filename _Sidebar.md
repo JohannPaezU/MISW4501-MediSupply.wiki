@@ -5,8 +5,8 @@
 * Prototipos (versión final):
     * [Prototipo final: versión web](https://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=7-878&p=f&t=USe14yzBPDXKNg7c-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=7%3A874)
     * [Prototipo final: versión web (Modo edicion)](https://www.figma.com/design/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=1-2&t=Yfax70iwHzUYTa86-1)
-    * [Prototipo final: versión móvil](https://google.com)
-    * [Prototipo final: versión móvil (Modo edición)](https://google.com)
+    * [Prototipo final: versión móvil](https://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=26-152&t=HlsdNNTwWXsRYuQq-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=26%3A152&show-proto-sidebar=1)
+    * [Prototipo final: versión móvil (Modo edición)](https://www.figma.com/design/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=0-1&p=f&t=hpvULd5kAh20pKre-0)
 
 * Resultados finales de los experimentos de arquitectura:
     * [Ejecución de experimento de Disponibilidad](https://github.com/JohannPaezU/MISW4501-Experimento-Disponibilidad)
