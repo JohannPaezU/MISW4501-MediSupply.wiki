@@ -23,7 +23,7 @@
 
 * Boards del proyecto:
     * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1)
-        * Gestión de actividades de la semana 7
+        * [Gestión de actividades de la semana 7](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%20199&sprintStarted=true&sprints=199)
     * [Backlog general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
         * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
         * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
