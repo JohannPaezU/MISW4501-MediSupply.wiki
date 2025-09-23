@@ -1,6 +1,13 @@
 ### Proyecto del curso
 
-#### 🚀 Semana 7
+#### 🚀 Semana 8
+
+* [Presentación final del proyecto](Presentación-final-del-proyecto)
+
+***
+
+<details>
+<summary> 🚀 Semana 7</summary>
 
 * Prototipos (versión final):
     * [Prototipo final: versión web](https://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=7-878&p=f&t=USe14yzBPDXKNg7c-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=7%3A874)
@@ -28,6 +35,8 @@
         * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
         * [Filtrado por features](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10007)
         * [Filtrado por historias de usuario](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?issueType=10003)
+
+</details>
 
 ***
 
