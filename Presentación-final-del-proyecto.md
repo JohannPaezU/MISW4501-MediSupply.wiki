@@ -96,6 +96,7 @@
 #### 7.1 Gestión de proyecto
 * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1)
 * [Backlog general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+* [Gestión de actividades: Semana 8](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%20232&sprints=232)
 
 #### 7.2 Backlogs especializados
 * [Backlog de arquitectura](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%2035&sprints=35)
