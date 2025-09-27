@@ -48,12 +48,12 @@
 ### 4. Presentación de prototipos
 
 #### 4.1 Prototipos web
-* [Prototipo final: versión web](https://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=7-878&p=f&t=USe14yzBPDXKNg7c-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=7%3A874)
-* [Prototipo final: versión web (Modo edición)](https://www.figma.com/design/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=1-2&t=Yfax70iwHzUYTa86-1)
+* [Prototipo final: versión web](hhttps://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=2189-931&p=f&t=LRay1O66iZEgTE8L-1&scaling=min-zoom&content-scaling=fixed&page-id=2176%3A3072&starting-point-node-id=2189%3A931)
+* [Prototipo final: versión web (Modo edición)](https://www.figma.com/design/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=2176-3072&t=G2XoOiFLvtLXNUHQ-1)
 
 #### 4.2 Prototipos móvil
-* [Prototipo final: versión móvil](https://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=26-152&t=HlsdNNTwWXsRYuQq-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=26%3A152&show-proto-sidebar=1)
-* [Prototipo final: versión móvil (Modo edición)](https://www.figma.com/design/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=0-1&p=f&t=hpvULd5kAh20pKre-0)
+* [Prototipo final: versión móvil](https://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=2191-2495&p=f&t=MDONqfp6AbTVRY3P-1&scaling=scale-down&content-scaling=fixed&page-id=2191%3A2305&starting-point-node-id=2191%3A2495)
+* [Prototipo final: versión móvil (Modo edición)](https://www.figma.com/design/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=2191-2305&t=G2XoOiFLvtLXNUHQ-1)
 
 ### 5. Documentación técnica
 
