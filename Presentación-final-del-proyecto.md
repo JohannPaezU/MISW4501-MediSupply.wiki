@@ -48,7 +48,7 @@
 ### 4. Presentación de prototipos
 
 #### 4.1 Prototipos web
-* [Prototipo final: versión web](hhttps://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=2189-931&p=f&t=LRay1O66iZEgTE8L-1&scaling=min-zoom&content-scaling=fixed&page-id=2176%3A3072&starting-point-node-id=2189%3A931)
+* [Prototipo final: versión web](https://www.figma.com/proto/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=2189-931&p=f&t=LRay1O66iZEgTE8L-1&scaling=min-zoom&content-scaling=fixed&page-id=2176%3A3072&starting-point-node-id=2189%3A931)
 * [Prototipo final: versión web (Modo edición)](https://www.figma.com/design/WLm3sIJmezgrTfCfSkTBHh/MediSupply?node-id=2176-3072&t=G2XoOiFLvtLXNUHQ-1)
 
 #### 4.2 Prototipos móvil
