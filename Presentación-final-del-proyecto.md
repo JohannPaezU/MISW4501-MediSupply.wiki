@@ -72,11 +72,9 @@
 ### 6. Documentación adicional
 
 #### 6.1 Guía de usuario
-[WEB FINAL.pdf](https://github.com/user-attachments/files/22570144/WEB.FINAL.pdf)
-
-[APP FINAL_usuario_institucional.pdf](https://github.com/user-attachments/files/22570146/APP.FINAL_usuario_institucional.pdf)
-
-[APP FINAL_usuario_comercial.pdf](https://github.com/user-attachments/files/22570147/APP.FINAL_usuario_comercial.pdf)
+* [WEB FINAL.pdf](https://github.com/user-attachments/files/22570144/WEB.FINAL.pdf)
+* [APP FINAL_usuario_institucional.pdf](https://github.com/user-attachments/files/22570146/APP.FINAL_usuario_institucional.pdf)
+* [APP FINAL_usuario_comercial.pdf](https://github.com/user-attachments/files/22570147/APP.FINAL_usuario_comercial.pdf)
 
 
 #### 6.2 Documento de lecciones aprendidas
