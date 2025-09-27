@@ -3,6 +3,7 @@
 #### 🚀 Semana 8
 
 * [Presentación final del proyecto](Presentación-final-del-proyecto)
+* [Retrospectiva de Proyecto Final 1](Retrospectiva-de-Proyecto-Final-1)
 
 ***
 
