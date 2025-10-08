@@ -1,1 +1,1 @@
-Copyright © 2025, MISW4501 - Proyecto Final 1<br>
+Copyright © 2025, MISW4501 - Proyecto Final<br>

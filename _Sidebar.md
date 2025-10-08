@@ -1,9 +1,37 @@
-### Proyecto del curso
+### Proyecto del curso II
 
-#### 🚀 Semana 8
+#### 🚀 Sprint 1
+
+* Reportes:
+    * [Burndown chart](Burndown-chart-S1)
+    * [Velocity time chart](Velocity-time-chart-S1)
+    * [Business value chart](Business-value-chart-S1)
+    * [Release burndown chart](Release-burndown-chart-S1)
+    * [Code coverage chart](Code-coverage-chart-S1)
+
+* Prácticas DevOps:  
+    * [Prácticas de integración continua](Prácticas-de-integracion-continua-S1)
+    * [Prácticas de despliegue continuo](Prácticas-de-despliegue-continuo-S1)
+    * [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-S1)
+    * [Commits/PRs por integrante](Commits-por-integrante-S1)
+    * [Ejecución del plan de pruebas](Ejecución-del-plan-de-pruebas-S1)
+    
+* Scrum:
+    * [Planeación](Planeacion-S1)
+    * [Retrospectiva](Retrospectiva-S1)
+    * [Demostración](Demostracion-S1)
+
+***
+
+### Proyecto del curso I
+
+<details>
+<summary> 🚀 Semana 8</summary>
 
 * [Presentación final del proyecto](Presentación-final-del-proyecto)
 * [Retrospectiva de Proyecto Final 1](Retrospectiva-de-Proyecto-Final-1)
+
+</details>
 
 ***
 

@@ -1,4 +1,4 @@
-# MISW4501 - Proyecto Final 1 - Wiki
+# MISW4501 - Proyecto Final - Wiki
 
 ### Integrantes
 
