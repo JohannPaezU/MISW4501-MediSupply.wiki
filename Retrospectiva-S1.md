@@ -1,0 +1,1 @@
+⚠️ Esta gráfica se completará durante la semana 2 del sprint 1
