@@ -10,8 +10,7 @@
     * [Code coverage chart](Code-coverage-chart-S1)
 
 * Prácticas DevOps:  
-    * [Prácticas de integración continua](Prácticas-de-integracion-continua-S1)
-    * [Prácticas de despliegue continuo](Prácticas-de-despliegue-continuo-S1)
+    * [Prácticas de CI/CD](Prácticas-de-cicd-S1)
     * [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-S1)
     * [Commits/PRs por integrante](Commits-por-integrante-S1)
     * [Ejecución del plan de pruebas](Ejecución-del-plan-de-pruebas-S1)
