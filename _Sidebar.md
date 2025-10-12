@@ -11,11 +11,14 @@
 
 * Prácticas DevOps:  
     * [Prácticas de CI/CD](Prácticas-de-cicd-S1)
-    * [Sprint 1 backlog](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%20200&sprints=200)
+    * [Sprint backlog](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%20200&sprints=200)
     * [Asignación de tareas por integrante](Asignación-de-tareas-por-integrante-S1)
     * [Commits/PRs por integrante](Commits-por-integrante-S1)
     * [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-S1)
     * [Ejecución del plan de pruebas](Ejecución-del-plan-de-pruebas-S1)
+
+* Boards del proyecto:
+    * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1)
 
 * Scrum:
     * [Planeación](Planeacion-S1)
