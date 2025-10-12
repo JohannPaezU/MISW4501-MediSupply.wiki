@@ -1,6 +1,6 @@
 ### Proyecto del curso II
 
-#### 🚀 Sprint 1
+#### 🚀 Sprint 1 - Semana 1
 
 * Reportes:
     * [Burndown chart](Burndown-chart-S1)
