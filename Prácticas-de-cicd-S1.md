@@ -1,4 +1,4 @@
-## Prácticas de Integración Continua (semana 1 del sprint 1)
+## Prácticas de Integración Continua y Despliegue Continuo (semana 1 del sprint 1)
 
 ### Backend
 ![](https://github.com/user-attachments/assets/2517f18a-5d22-4eb7-a871-5287e1703781)
@@ -15,23 +15,15 @@
 [Link al Github Actions Mobile](https://github.com/JohannPaezU/MISW4501-MediSupply/blob/develop/.github/workflows/android-ci.yml)
 
 ### Web 
-
-## Prácticas de Despliegue Continuo (semana 1 del sprint 1)
-
-### Backend
-
-### Mobile 
-![](https://github.com/user-attachments/assets/0e5b1c51-1874-4e76-b7fd-67a7aa885794)
+![](https://github.com/user-attachments/assets/32d1097e-6a91-42a2-a21b-028e3f9b5ac6)
 |:--:| 
-**Imagen en HD:** https://github.com/user-attachments/assets/0e5b1c51-1874-4e76-b7fd-67a7aa885794
+**Imagen en HD:** https://github.com/user-attachments/assets/32d1097e-6a91-42a2-a21b-028e3f9b5ac6
 
-
-### Web 
-
+[Link al Github Actions Web](https://github.com/JohannPaezU/MISW4501-MediSupply/blob/develop/.github/workflows/frontend.yml)
 
 *** 
 
-## Prácticas de Integración Continua (semana 2 del sprint 1)
+## Prácticas de Integración Continua y Despliegue Continuo (semana 2 del sprint 1)
 
 ### Backend
 ⚠️ Esto se completará durante la semana 2 del sprint 1
@@ -41,15 +33,3 @@
 
 ### Web 
 ⚠️ Esto se completará durante la semana 2 del sprint 1
-
-## Prácticas de Despliegue Continuo (semana 2 del sprint 1)
-
-### Backend
-⚠️ Esto se completará durante la semana 2 del sprint 1
-
-### Mobile 
-⚠️ Esto se completará durante la semana 2 del sprint 1
-
-### Web
-⚠️ Esto se completará durante la semana 2 del sprint 1
-
