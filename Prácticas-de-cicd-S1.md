@@ -1,9 +1,9 @@
 ## Prácticas de Integración Continua y Despliegue Continuo (semana 1 del sprint 1)
 
 ### Backend
-![](https://github.com/user-attachments/assets/ecb1e8bd-ffac-478b-bcd7-df708f0a491e)
+![](https://github.com/user-attachments/assets/91506dce-733a-45f4-b619-9b04bad40dbb)
 |:--:| 
-**Imagen en HD:** https://github.com/user-attachments/assets/ecb1e8bd-ffac-478b-bcd7-df708f0a491e
+**Imagen en HD:** https://github.com/user-attachments/assets/91506dce-733a-45f4-b619-9b04bad40dbb
 
 [Link al Github Actions Backend](https://github.com/JohannPaezU/MISW4501-MediSupply/blob/develop/.github/workflows/backend.yml)
 
