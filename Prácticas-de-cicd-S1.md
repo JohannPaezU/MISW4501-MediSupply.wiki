@@ -24,7 +24,6 @@
 ![](https://github.com/user-attachments/assets/0e5b1c51-1874-4e76-b7fd-67a7aa885794)
 |:--:| 
 **Imagen en HD:** https://github.com/user-attachments/assets/0e5b1c51-1874-4e76-b7fd-67a7aa885794
-[Link al Github Actions Backend](https://github.com/JohannPaezU/MISW4501-MediSupply/blob/develop/.github/workflows/backend.yml)
 
 
 ### Web 
