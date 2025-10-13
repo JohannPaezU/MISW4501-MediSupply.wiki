@@ -3,6 +3,7 @@
 ### Backend
 
 ### Mobile 
+<img width="764" height="764" alt="image" src="https://github.com/user-attachments/assets/efda2897-537c-4021-871d-bb02794769b4" />
 
 ### Web 
 
@@ -11,6 +12,7 @@
 ### Backend
 
 ### Mobile 
+<img width="764" height="764" alt="image" src="https://github.com/user-attachments/assets/efda2897-537c-4021-871d-bb02794769b4" />
 
 ### Web 
 
