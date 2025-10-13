@@ -3,7 +3,9 @@
 ### Backend
 
 ### Mobile 
-<img width="1497" height="764" alt="image" src="https://github.com/user-attachments/assets/bab329bf-b796-4f03-85dd-b67335bef146" />
+![](https://github.com/user-attachments/assets/bab329bf-b796-4f03-85dd-b67335bef146)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/bab329bf-b796-4f03-85dd-b67335bef146
 
 ### Web 
 
@@ -12,7 +14,9 @@
 ### Backend
 
 ### Mobile 
-<img width="1509" height="827" alt="image" src="https://github.com/user-attachments/assets/0e5b1c51-1874-4e76-b7fd-67a7aa885794" />
+![]()
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/0e5b1c51-1874-4e76-b7fd-67a7aa885794
 
 ### Web 
 
