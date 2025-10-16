@@ -18,7 +18,7 @@
     * [Ejecución del plan de pruebas](Ejecución-del-plan-de-pruebas-S1)
 
 * Boards del proyecto:
-    * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1)
+    * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=type%20%3D%20Story)
 
 * Scrum:
     * [Planeación](Planeacion-S1)
