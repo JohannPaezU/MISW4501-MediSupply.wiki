@@ -3,7 +3,7 @@
 
 
 ## Burndown chart (semana 2 del sprint 1)
-![](https://github.com/user-attachments/assets/c442964f-b14a-4a87-83b7-caba76f4b697)
+![](https://github.com/user-attachments/assets/d6bf8703-005c-49ea-9cf6-a1a06775455c)
 
 
 # 📊 Estadísticas del Sprint 1
