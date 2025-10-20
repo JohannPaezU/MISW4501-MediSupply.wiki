@@ -22,6 +22,7 @@
 
 * Scrum:
     * [Planeación](Planeacion-S1)
+    * [Planeación: Sprint 2](Planeacion-S2)
     * [Retrospectiva](Retrospectiva-S1)
 
 ***
