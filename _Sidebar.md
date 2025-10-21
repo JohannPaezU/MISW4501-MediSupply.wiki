@@ -1,5 +1,33 @@
 ### Proyecto del curso II
 
+#### 🚀 Sprint 2
+
+* Reportes:
+    * [Burndown chart](Burndown-chart-S2)
+    * [Velocity time chart](Velocity-time-chart-S2)
+    * [Business value chart](Business-value-chart-S2)
+    * [Release burndown chart](Release-burndown-chart-S2)
+    * [Code coverage chart](Code-coverage-chart-S2)
+
+* Prácticas DevOps:  
+    * [Prácticas de CI/CD](Prácticas-de-cicd-S2)
+    * [Sprint backlog](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%20201&sprints=201)
+    * [Asignación de tareas por integrante](Asignación-de-tareas-por-integrante-S2)
+    * [Commits/PRs por integrante](Commits-por-integrante-S2)
+    * [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-S1)
+    * [Ejecución del plan de pruebas](Ejecución-del-plan-de-pruebas-S2)
+
+* Boards del proyecto:
+    * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=type%20%3D%20Story)
+
+* Scrum:
+    * [Planeación](Planeacion-S2)
+    * [Planeación: Sprint 3](Planeacion-S3)
+    * [Retrospectiva](Retrospectiva-S2)
+    * [Demostración](Demostración-S2)
+
+***
+
 #### 🚀 Sprint 1
 
 * Reportes:
