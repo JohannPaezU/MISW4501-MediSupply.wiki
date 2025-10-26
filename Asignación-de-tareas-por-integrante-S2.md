@@ -32,3 +32,29 @@
 | [HU07](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-174) | SCRUM-174 - Realizar Prueases End-to-end | Johann Sebastian Paez Campos |
 | [HU07](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-175) | SCRUM-175 - Realizar pruebas manuales | Miguel Fernando Padilla Espino |
 | [HU07](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-176) | SCRUM-176 - Realizar pruebas backend | js.cervantes |
+
+
+
+---
+
+### 📌 HU04 – Consulta de reportes e informes de los vendedores
+- **ID:** [SCRUM-71](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-73)  
+---
+
+### 📌 HU06 – Consulta de clientes por parte de los vendedores
+- **ID:** [SCRUM-74](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-51)  
+
+---
+
+### 📌 HU07 – Consulta de ruta de visita por fecha
+- **ID:** [SCRUM-45](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-52)  
+
+---
+
+### 📌 HU08 – Registro de la visita de un cliente
+- **ID:** [SCRUM-72](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-53)  
+
+---
+
+### 📌 HU09 – Creación de un pedido en línea con consulta de inventario en tiempo real
+- **ID:** [SCRUM-72](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-54)  
