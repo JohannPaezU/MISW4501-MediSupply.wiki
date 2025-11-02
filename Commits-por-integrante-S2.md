@@ -64,7 +64,6 @@
 
 
 #### Code frequency
-![](https://github.com/user-attachments/assets/)
+![](https://github.com/user-attachments/assets/f8ad7dbb-1e74-4ba9-8c0e-595e7ab73978)
 |:--:| 
-**Imagen en HD:** https://github.com/user-attachments/assets/
-
+**Imagen en HD:** https://github.com/user-attachments/assets/f8ad7dbb-1e74-4ba9-8c0e-595e7ab73978
