@@ -1,5 +1,37 @@
 ### Proyecto del curso II
 
+#### 🚀 Sprint 3
+
+* Reportes:
+    * [Burndown chart](Burndown-chart-S3)
+    * [Velocity time chart](Velocity-time-chart-S3)
+    * [Business value chart](Business-value-chart-S3)
+    * [Release burndown chart](Release-burndown-chart-S3)
+    * [Code coverage chart](Code-coverage-chart-S3)
+
+* Prácticas DevOps:  
+    * [Prácticas de CI/CD](Prácticas-de-cicd-S3)
+    * [Sprint backlog](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1?jql=Sprint%20%3D%20202&sprints=202)
+    * [Asignación de tareas por integrante](Asignación-de-tareas-por-integrante-S3)
+    * [Commits/PRs por integrante](Commits-por-integrante-S3)
+    * [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-S1)
+    * [Ejecución del plan de pruebas](Ejecución-del-plan-de-pruebas-S3)
+
+* Boards del proyecto:
+    * [Tablero general](https://proyecto-final-grupo-009.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=type%20%3D%20Story)
+
+* Scrum:
+    * [Planeación](Planeacion-S3)
+    * [Retrospectiva](Retrospectiva-S3)
+    * [Demostración](Demostración-S3)
+
+* Cierre del proyecto:
+    * [Reporte de HUs implementadas](Reporte-de-HUs-implementadas-S3)
+    * [Reporte de la arquitectura final del proyecto](Reporte-de-la-arquitectura-final-del-proyecto-S3)
+    * [Funcionamiento del software construido](Demostración-S3)
+
+***
+
 #### 🚀 Sprint 2
 
 * Reportes:
@@ -28,7 +60,8 @@
 
 ***
 
-#### 🚀 Sprint 1
+<details>
+<summary> 🚀 Sprint 1</summary>
 
 * Reportes:
     * [Burndown chart](Burndown-chart-S1)
@@ -53,6 +86,8 @@
     * [Planeación: Sprint 2](Planeacion-S2)
     * [Retrospectiva](Retrospectiva-S1)
     * [Demostración](Demostración-S1)
+
+</details>
 
 ***
 
