@@ -14,23 +14,23 @@ A continuación, se listan las Historias de Usuario refinadas junto con sus enla
 ---
 
 ### 📌 HU04 – Consulta de reportes e informes de los vendedores
-- **ID:** [SCRUM-71](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-73)  
+- **ID:** [SCRUM-73](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-73)  
 ---
 
 ### 📌 HU06 – Consulta de clientes por parte de los vendedores
-- **ID:** [SCRUM-74](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-51)  
+- **ID:** [SCRUM-51](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-51)  
 
 ---
 
 ### 📌 HU07 – Consulta de ruta de visita por fecha
-- **ID:** [SCRUM-45](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-52)  
+- **ID:** [SCRUM-52](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-52)  
 
 ---
 
 ### 📌 HU08 – Registro de la visita de un cliente
-- **ID:** [SCRUM-72](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-53)  
+- **ID:** [SCRUM-53](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-53)  
 
 ---
 
 ### 📌 HU09 – Creación de un pedido en línea con consulta de inventario en tiempo real
-- **ID:** [SCRUM-72](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-54)  
+- **ID:** [SCRUM-54](https://proyecto-final-grupo-009.atlassian.net/browse/SCRUM-54)  
