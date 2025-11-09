@@ -22,8 +22,10 @@
 ⚠️ Esta gráfica se completará durante la semana 1 del sprint 3
 
 #### Code frequency
-⚠️ Esta gráfica se completará durante la semana 1 del sprint 3
-***
+![](https://github.com/user-attachments/assets/6c1936b6-5bb2-46df-970f-16d26c4e23b2)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/6c1936b6-5bb2-46df-970f-16d26c4e23b2
+
 
 ## 📅 Semana 2
 
