@@ -1,7 +1,9 @@
 ## 📅 Semana 1
 
 ### Commits realizados
-⚠️ Esta gráfica se completará durante la semana 1 del sprint 3
+![](https://github.com/user-attachments/assets/7cde58db-57a9-4956-9f17-05a4a18292bf)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/7cde58db-57a9-4956-9f17-05a4a18292bf
 
 ### PRs realizados
 ⚠️ Esta gráfica se completará durante la semana 1 del sprint 3
