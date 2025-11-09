@@ -6,7 +6,7 @@
 **Imagen en HD:** https://github.com/user-attachments/assets/7cde58db-57a9-4956-9f17-05a4a18292bf
 
 ### PRs realizados.
-![](ttps://github.com/user-attachments/assets/4e4e0d9b-2a2e-4a06-bdd9-2701fb886a31)
+![](https://github.com/user-attachments/assets/4e4e0d9b-2a2e-4a06-bdd9-2701fb886a31)
 |:--:| 
 **Imagen en HD:** ttps://github.com/user-attachments/assets/4e4e0d9b-2a2e-4a06-bdd9-2701fb886a31
 
