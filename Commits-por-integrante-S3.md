@@ -19,7 +19,10 @@
 **Imagen en HD:** https://github.com/user-attachments/assets/98a4f2b1-aad4-4b19-9461-64493d34380e
 
 #### Distribución por persona
-⚠️ Esta gráfica se completará durante la semana 1 del sprint 3
+![](https://github.com/user-attachments/assets/e2364ca2-a328-405e-b335-b44ac7900ec5)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/e2364ca2-a328-405e-b335-b44ac7900ec5
+
 
 #### Code frequency
 ![](https://github.com/user-attachments/assets/6c1936b6-5bb2-46df-970f-16d26c4e23b2)
