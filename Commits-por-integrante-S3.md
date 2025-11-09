@@ -9,7 +9,9 @@
 ### Métricas
 
 #### Pulse
-⚠️ Esta gráfica se completará durante la semana 1 del sprint 3
+![](https://github.com/user-attachments/assets/98a4f2b1-aad4-4b19-9461-64493d34380e)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/98a4f2b1-aad4-4b19-9461-64493d34380e
 
 #### Distribución por persona
 ⚠️ Esta gráfica se completará durante la semana 1 del sprint 3
