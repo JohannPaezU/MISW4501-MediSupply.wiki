@@ -1,5 +1,6 @@
 ## Business value chart (semana 1 del sprint 3)
-⚠️ Esta gráfica se completará durante la semana 1 del sprint 3
+![](https://github.com/user-attachments/assets/c7e39615-3339-4af5-8910-a0d79662b79b)
+
 
 ## Business value chart (semana 2 del sprint 3)
 ⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
