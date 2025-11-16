@@ -27,17 +27,23 @@
 ## Prácticas de Integración Continua y Despliegue Continuo (semana 2 del sprint 3)
 
 ### Backend
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/c35b80f7-44bf-4611-a1ea-fd93711dc6df)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/c35b80f7-44bf-4611-a1ea-fd93711dc6df
 
 [Link al Github Actions Backend](https://github.com/JohannPaezU/MISW4501-MediSupply/blob/develop/.github/workflows/backend.yml)
 
 ### Mobile 
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/414d8172-0610-4e69-80ca-28695c0ad5d4)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/414d8172-0610-4e69-80ca-28695c0ad5d4
 
 [Link al Github Actions Mobile](https://github.com/JohannPaezU/MISW4501-MediSupply/blob/develop/.github/workflows/android-ci.yml)
 
 ### Web 
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/a74f6268-e47a-4362-b981-ad3655876f45)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/a74f6268-e47a-4362-b981-ad3655876f45
 
 [Link al Github Actions Web](https://github.com/JohannPaezU/MISW4501-MediSupply/blob/develop/.github/workflows/frontend.yml)
 
