@@ -33,21 +33,33 @@
 ## 📅 Semana 2
 
 ### Commits realizados
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/c3313b53-1d16-4a34-9e3d-341ad4db05e3)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/c3313b53-1d16-4a34-9e3d-341ad4db05e3
+
 
 ### PRs realizados
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/794555de-67de-4ad5-899e-1019c3041802)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/794555de-67de-4ad5-899e-1019c3041802
 
 ### Métricas
 
 #### Pulse
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/c4916243-2f9c-4245-87cd-9a247cb91f39)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/c4916243-2f9c-4245-87cd-9a247cb91f39
 
 #### Distribución por persona
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/e7163b67-18b5-483c-906f-90dab8804bac)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/e7163b67-18b5-483c-906f-90dab8804bac
 
 #### Code frequency
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/d33a178a-fcc4-444a-8729-58fe718ab430)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/d33a178a-fcc4-444a-8729-58fe718ab430
+
 ***
 
 ## 📅 Semana 3
