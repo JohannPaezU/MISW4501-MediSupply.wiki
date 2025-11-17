@@ -17,13 +17,20 @@
 ## Ejecución del plan de pruebas (semana 2 del sprint 3)
 
 ### Backend
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/197146df-dfd6-4185-baa7-c7c7ef78f0ba)
+![](https://github.com/user-attachments/assets/5eb85622-fc32-45b6-9963-c2cd15787c8f)
+![](https://github.com/user-attachments/assets/80fb4eed-2d97-470c-9a89-91e9d6bb5e1c)
 
 ### Mobile 
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/a95200ab-216c-4969-94fb-11d1ec40eb73)
+![](https://github.com/user-attachments/assets/2a22b041-604c-407f-8551-17604cb3c4dd)
+![](https://github.com/user-attachments/assets/243a2073-5a37-4130-ae68-a593e89d8b67)
 
 ### Web 
-⚠️ Esta gráfica se completará durante la semana 2 del sprint 3
+![](https://github.com/user-attachments/assets/d3b0fdf9-e869-48aa-9f14-0bb0d51b061e)
+![](https://github.com/user-attachments/assets/fe873cc9-10ea-44e4-a593-d3643ea5771b)
+![](https://github.com/user-attachments/assets/68ce6192-f39c-4afa-a342-79103b98e927)
+
 
 *** 
 
