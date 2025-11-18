@@ -6,4 +6,4 @@
 ![](https://github.com/user-attachments/assets/63f05064-85be-4d0a-bf65-287bf245e523)
 
 ## Business value chart (semana 3 del sprint 3)
-⚠️ Esta gráfica se completará durante la semana 3 del sprint 3
+![](https://github.com/user-attachments/assets/0d42a204-cfa5-4a68-acc0-5fdf52a94e00)
