@@ -5,4 +5,4 @@
 ![](https://github.com/user-attachments/assets/853ec0c5-5b4c-4724-8626-4cba9597f21a)
 
 ## Burndown chart (semana 3 del sprint 3)
-⚠️ Esta gráfica se completará durante la semana 3 del sprint 3
+![](https://github.com/user-attachments/assets/30d989d2-4253-48f8-9b67-f5ba67863972)
