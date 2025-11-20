@@ -1,10 +1,11 @@
 ### Proyecto del curso II
 
 #### 🚀 Cierre del proyecto (semana 8)
-    * [Reporte de HUs implementadas](Reporte-de-HUs-implementadas-S3)
-    * [Reporte de la arquitectura final del proyecto](Reporte-de-la-arquitectura-final-del-proyecto-S3)
-    * [Funcionamiento del software construido](Demostración-S3)
+* [Reporte de HUs implementadas](Reporte-de-HUs-implementadas-S3)
+* [Reporte de la arquitectura final del proyecto](Reporte-de-la-arquitectura-final-del-proyecto-S3)
+* [Funcionamiento del software construido](Demostración-S3)
 
+***
 
 #### 🚀 Sprint 3
 
