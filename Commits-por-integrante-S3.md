@@ -65,7 +65,9 @@
 ## 📅 Semana 3
 
 ### Commits realizados
-⚠️ Esta gráfica se completará durante la semana 3 del sprint 3
+![](https://github.com/user-attachments/assets/c62a0799-d8e2-43c2-841c-1e484a5d5ad1)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/c62a0799-d8e2-43c2-841c-1e484a5d5ad1
 
 ### PRs realizados
 ⚠️ Esta gráfica se completará durante la semana 3 del sprint 3
@@ -79,4 +81,8 @@
 ⚠️ Esta gráfica se completará durante la semana 3 del sprint 3
 
 #### Code frequency
-⚠️ Esta gráfica se completará durante la semana 3 del sprint 3
+![](https://github.com/user-attachments/assets/d072c96d-6b5e-4ab9-ab86-eecc76fda503)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/d072c96d-6b5e-4ab9-ab86-eecc76fda503
+
+
