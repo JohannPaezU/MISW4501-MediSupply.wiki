@@ -70,7 +70,9 @@
 **Imagen en HD:** https://github.com/user-attachments/assets/c62a0799-d8e2-43c2-841c-1e484a5d5ad1
 
 ### PRs realizados
-⚠️ Esta gráfica se completará durante la semana 3 del sprint 3
+![](https://github.com/user-attachments/assets/bdfe9c36-e549-41c0-8d51-52e2ad5ca5d3)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/bdfe9c36-e549-41c0-8d51-52e2ad5ca5d3
 
 ### Métricas
 
