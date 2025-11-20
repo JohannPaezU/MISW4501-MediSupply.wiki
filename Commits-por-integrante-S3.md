@@ -65,9 +65,10 @@
 ## 📅 Semana 3
 
 ### Commits realizados
-![](https://github.com/user-attachments/assets/c62a0799-d8e2-43c2-841c-1e484a5d5ad1)
+![](https://github.com/user-attachments/assets/38e20ac5-ee8a-4b01-89e8-ace7d566a965)
 |:--:| 
-**Imagen en HD:** https://github.com/user-attachments/assets/c62a0799-d8e2-43c2-841c-1e484a5d5ad1
+**Imagen en HD:** https://github.com/user-attachments/assets/38e20ac5-ee8a-4b01-89e8-ace7d566a965
+
 
 ### PRs realizados
 ![](https://github.com/user-attachments/assets/bdfe9c36-e549-41c0-8d51-52e2ad5ca5d3)
@@ -82,7 +83,9 @@
 **Imagen en HD:** https://github.com/user-attachments/assets/d70eb053-eb9d-463a-a768-2c82e8b2e5ed
 
 #### Distribución por persona
-⚠️ Esta gráfica se completará durante la semana 3 del sprint 3
+![](https://github.com/user-attachments/assets/c62a0799-d8e2-43c2-841c-1e484a5d5ad1)
+|:--:| 
+**Imagen en HD:** https://github.com/user-attachments/assets/c62a0799-d8e2-43c2-841c-1e484a5d5ad1
 
 #### Code frequency
 ![](https://github.com/user-attachments/assets/d072c96d-6b5e-4ab9-ab86-eecc76fda503)
