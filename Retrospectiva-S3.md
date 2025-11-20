@@ -4,5 +4,7 @@
 |:--:| 
 **Enlace al tablero:** https://miro.com/app/board/uXjVLN5ooV4=/?share_link_id=662377463108
 
+### Video
+https://github.com/user-attachments/assets/24853050-6da6-4029-a652-e15c949e6393
 
 
