@@ -1,7 +1,7 @@
 ## Code Coverage Report (semana 3 del sprint 3)
 
 ### Backend
-⚠️ Esta gráfica se completará durante la semana 3 del sprint 3
+![](https://github.com/user-attachments/assets/38eb9d7c-d116-4def-a6d3-6bf102d28a6c)
 
 ***
 ### Mobile 
